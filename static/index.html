@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="is">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ÍSAT 2025 leit</title>
+  <link rel="stylesheet" href="static/style.css">
+  <link rel="stylesheet" href="static/chat.css">
+  <!-- THEME -->
+</head>
+<body>
+  <main class="wrap">
+    <header class="head">
+      <span class="badge">ÍSAT 2025</span>
+      <h1>Atvinnugreinaflokkun</h1>
+      <p class="lede">Finndu atvinnugreinanúmer eftir starfsemi eða númeri.</p>
+    </header>
+
+    <form class="search" role="search" onsubmit="return false">
+      <label for="q" class="sr-only">Leita í ÍSAT 2025</label>
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      <input id="q" type="search" autocomplete="off" spellcheck="false"
+             placeholder="t.d. hótel, forritun eða 62.10" autofocus>
+    </form>
+
+    <div id="examples" class="examples">
+      <span>Prófaðu</span>
+      <button type="button">fiskvinnsla</button>
+      <button type="button">hugbúnaður</button>
+      <button type="button">gisting</button>
+      <button type="button">56</button>
+    </div>
+
+    <p id="status" class="status" aria-live="polite"></p>
+    <ol id="results" class="results"></ol>
+
+    <footer class="foot">Frumgerð - ekki tilbúin.</footer>
+  </main>
+  <script src="static/app.js"></script>
+</body>
+</html>
