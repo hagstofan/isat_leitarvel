@@ -1,0 +1,1667 @@
+# Extracted from ÍSAT 2008, Hagstofa Íslands (https://hagstofa.is/media/49171/isat2008.pdf).
+10	INNGANGUR
+10.12	Slátrun og vinnsla á alifuglakjöti
+10.12.0	Slátrun og vinnsla á alifuglakjöti
+10.13	Framleiðsla á kjötafurðum
+10.13.0	Framleiðsla á kjötafurðum
+10.20.1	Frysting fiskafurða, krabbadýra og lindýra
+10.20.2	Söltun, þurrkun og hersla fiskafurða, krabbadýra
+10.20.3	Mjöl- og lýsisvinnsla
+10.20.4	Framleiðsla lagmetis úr fiskafurðum, krabbadýrum
+10.20.9	Önnur ótalin vinnsla fiskafurða, krabbadýra og lindýra
+12	INNGANGUR
+21	bálkur og 88 deildir Í ÍSAT95 voru 17 bálkar og 62 deildir en í ÍSAT2008 er 21 bálkur og 88 deildir. Í efsta þrepi atvinnu­
+14	INNGANGUR
+16	INNGANGUR
+18	INNGANGUR
+20	INNGANGUR
+19	BEC-flokka. BEC var endurskoðað árið 1986 á grundvelli þriðju endurskoðunar SITC. Eftir það hefur
+22	INNGANGUR
+24	INNGANGUR
+11	CI Framleiðsla á tölvu-, rafeinda- og optískum vörum 26
+13	CK Framleiðsla á öðrum ótöldum vélum og tækjum 28
+15	CM Önnur framleiðsla, viðhald og uppsetning vélbúnaðar og tækja 31–33
+17	Vatnsveita, fráveita, meðhöndlun úrgangs og afmengun 36–39
+23	JB Fjarskipti 61
+25	Fjármála- og vátryggingastarfsemi 64–66
+26	Fasteignaviðskipti 68
+27	MA Starfsemi á sviði lögfræði, bókhalds, stjórnunar, arkitektúrs og verkfræði; tæknilegar prófanir og 69–71
+28	MB Vísindarannsóknir og þróunarstarf 72
+29	MC Önnur fagleg, vísindaleg eða tæknileg starfsemi 73–75
+30	Leigustarfsemi og ýmis sérhæfð þjónusta 77–82
+31	Opinber stjórnsýsla og varnarmál; almannatryggingar 84
+32	Fræðslustarfsemi 85
+33	QA Heilbrigðisþjónusta 86
+34	QB Umönnun á dvalarheimilum og félagsþjónusta án dvalar á stofnun 87 + 88
+35	Menningar-, íþrótta- og tómstundastarfsemi 90–93
+36	Félagasamtök og önnur þjónustustarfsemi 94–96
+37	Atvinnurekstur innan heimilis, þjónustustarfsemi og vöruframleiðsla til eigin nota 97 + 98
+38	Starfsemi stofnana og samtaka með úrlendisrétt 99*
+46	Heildverslun með landbúnaðarvélar, -tæki og hluti til
+46.9	46.2−46.7
+01	Ræktun nytjajurta og búfjárrækt, veiðar og tengd þjónustustarfsemi
+01.1	Ræktun nytjajurta annarra en fjölærra
+01.11	Kornrækt (að undanskildum hrísgrjónum), ræktun belgjurta og olíufræja
+01.11.0	Kornrækt (að undanskildum hrísgrjónum), ræktun belgjurta og olíufræja
+01.12	Hrísgrjónarækt
+01.12.0	Hrísgrjónarækt
+01.13	Ræktun grænmetis og melóna, róta og hnýðis
+01.13.1	Ræktun á aldingrænmeti og papriku
+01.13.2	Ræktun á kartöflum
+01.13.9	Ræktun á öðru ótöldu grænmeti, rótum og hnýði
+01.14	Ræktun sykurreyrs
+01.14.0	Ræktun sykurreyrs
+01.15	Tóbaksræktun
+01.15.0	Tóbaksræktun
+01.16	Ræktun trefjajurta
+01.16.0	Ræktun trefjajurta
+01.19	Önnur ræktun nytjajurta sem ekki eru fjölærar
+01.19.1	Blómarækt
+01.19.9	Önnur ótalin ræktun nytjajurta sem ekki eru fjölærar
+01.2	Ræktun fjölærra nytjajurta
+01.21	Ræktun á þrúgum
+01.21.0	Ræktun á þrúgum
+01.22	Ræktun hitabeltisávaxta og ávaxta frá heittempraða beltinu
+01.22.0	Ræktun hitabeltisávaxta og ávaxta frá heittempraða beltinu
+01.23	Ræktun sítrusávaxta
+01.23.0	Ræktun sítrusávaxta
+01.24	Ræktun kjarnaávaxta og steinaldina
+01.24.0	Ræktun kjarnaávaxta og steinaldina
+01.25	Ræktun annarra ávaxta og hnetna af trjám og runnum
+01.25.0	Ræktun annarra ávaxta og hnetna af trjám og runnum
+01.26	Ræktun olíuríkra ávaxta
+01.26.0	Ræktun olíuríkra ávaxta
+01.27	Ræktun jurta til drykkjargerðar
+01.27.0	Ræktun jurta til drykkjargerðar
+01.28	Ræktun krydd-, ilm- og lyfjajurta
+01.28.0	Ræktun krydd-, ilm- og lyfjajurta
+01.29	Ræktun annarra fjölærra nytjajurta
+01.29.0	Ræktun annarra fjölærra nytjajurta
+01.3	Plöntufjölgun
+01.30	Plöntufjölgun
+01.30.0	Plöntufjölgun
+01.4	Búfjárrækt
+01.41	Ræktun mjólkurkúa
+01.41.0	Ræktun mjólkurkúa
+01.42	Önnur nautgriparækt
+01.42.0	Önnur nautgriparækt
+01.43	Hrossarækt og ræktun annarra dýra af hrossaætt
+01.43.0	Hrossarækt og ræktun annarra dýra af hrossaætt
+01.44	Úlfaldarækt og ræktun dýra af úlfaldaætt
+01.44.0	Úlfaldarækt og ræktun dýra af úlfaldaætt
+01.45	Sauðfjár- og geitarækt
+01.45.0	Sauðfjár- og geitarækt
+01.46	Svínarækt
+01.46.0	Svínarækt
+01.47	Alifuglarækt og eggjaframleiðsla
+01.47.1	Alifuglarækt
+01.47.2	Eggjaframleiðsla
+01.49	Ræktun annarra dýra
+01.49.1	Loðdýrabú
+01.49.2	Æðarrækt og æðardúnstekja
+01.49.9	Ræktun annarra ótalinna dýra
+01.5	Blandaður búskapur
+01.50	Blandaður búskapur
+01.50.0	Blandaður búskapur
+01.6	Þjónustustarfsemi við landbúnað og starfsemi eftir uppskeru nytjajurta
+01.61	Þjónustustarfsemi við ræktun nytjajurta
+01.61.0	Þjónustustarfsemi við ræktun nytjajurta
+01.62	Þjónustustarfsemi við búfjárrækt
+01.62.0	Þjónustustarfsemi við búfjárrækt
+01.63	Starfsemi að lokinni uppskeru
+01.63.0	Starfsemi að lokinni uppskeru
+01.64	Vinnsla fræja fyrir sáningu
+01.64.0	Vinnsla fræja fyrir sáningu
+01.7	Veiðar og tengd þjónustustarfsemi
+01.70	Veiðar og tengd þjónustustarfsemi
+01.70.0	Veiðar og tengd þjónustustarfsemi
+02	Skógrækt og skógarhögg
+02.1	Skógrækt og önnur starfsemi tengd skógrækt
+02.10	Skógrækt og önnur starfsemi tengd skógrækt
+02.10.1	Rekstur gróðrastöðva fyrir skógartré
+02.10.9	Skógrækt og önnur ótalin starfsemi tengd henni
+02.2	Skógarhögg
+02.20	Skógarhögg
+02.20.0	Skógarhögg
+02.3	Söfnun afurða sem vaxa villtar en eru ekki tré
+02.30	Söfnun afurða sem vaxa villtar en eru ekki tré
+02.30.0	Söfnun afurða sem vaxa villtar en eru ekki tré
+02.4	Þjónustustarfsemi við skógrækt
+02.40	Þjónustustarfsemi við skógrækt
+02.40.0	Þjónustustarfsemi við skógrækt
+44	Yfirlitstöflur
+03	Fiskveiðar og fiskeldi
+03.1	Fiskveiðar
+03.11	Fiskveiðar í sjó
+03.11.1	Útgerð smábáta
+03.11.2	Útgerð fiskiskipa
+03.11.3	Hvalveiðar
+03.12	Ferskvatnsveiði
+03.12.0	Ferskvatnsveiði
+03.2	Eldi og ræktun í sjó og vatni
+03.21	Eldi og ræktun í sjó
+03.21.0	Eldi og ræktun í sjó
+03.22	Eldi og ræktun í ferskvatni
+03.22.0	Eldi og ræktun í ferskvatni
+05	Kolanám
+05.1	Steinkolanám
+05.10	Steinkolanám
+05.10.0	Steinkolanám
+05.2	Brúnkolanám
+05.20	Brúnkolanám
+05.20.0	Brúnkolanám
+06	Vinnsla á hráolíu og jarðgasi
+06.1	Vinnsla á hráolíu
+06.10	Vinnsla á hráolíu
+06.10.0	Vinnsla á hráolíu
+06.2	Vinnsla á jarðgasi
+06.20	Vinnsla á jarðgasi
+06.20.0	Vinnsla á jarðgasi
+07	Málmnám og málmvinnsla
+07.1	Járnnám
+07.10	Járnnám
+07.10.0	Járnnám
+07.2	Nám annarra málma en járns
+07.21	Nám á úran- og þórínmálmgrýti
+07.21.0	Nám á úran- og þórínmálmgrýti
+07.29	Nám annarra málma en járns
+07.29.0	Nám annarra málma en járns
+08	Nám og vinnsla annarra hráefna úr jörðu
+08.1	Grjót-, sand- og leirnám
+08.11	Grjótnám til skrautsteinagerðar og til bygginga, kalksteins-, gifs-, krítar- og flögubergsnám
+08.11.0	Grjótnám til skrautsteinagerðar og til bygginga, kalksteins-, gifs-, krítar- og flögubergsnám
+08.12	Malar-, sand- og leirnám
+08.12.0	Malar-, sand- og leirnám
+08.9	Nám og vinnsla annarra ótalinna hráefna úr jörðu
+08.91	Nám og vinnsla á steinefnum til efnaiðnaðar og áburðargerðar
+08.91.0	Nám og vinnsla á steinefnum til efnaiðnaðar og áburðargerðar
+08.92	Mótekja
+08.92.0	Mótekja
+08.93	Saltnám
+08.93.0	Saltnám
+08.99	Nám og vinnsla annarra ótalinna hráefna úr jörðu
+08.99.0	Nám og vinnsla annarra ótalinna hráefna úr jörðu
+09	Þjónustustarfsemi við námuvinnslu
+09.1	Þjónustustarfsemi við námuvinnslu á jarðolíu og jarðgasi
+09.10	Þjónustustarfsemi við námuvinnslu á jarðolíu og jarðgasi
+09.10.0	Þjónustustarfsemi við námuvinnslu á jarðolíu og jarðgasi
+09.9	Þjónustustarfsemi fyrir vinnslu annarra hráefna úr jörðu
+09.90	Þjónustustarfsemi fyrir vinnslu annarra hráefna úr jörðu
+09.90.0	Þjónustustarfsemi fyrir vinnslu annarra hráefna úr jörðu
+10.1	Kjötiðnaður
+10.11	Slátrun og vinnsla á kjöti, þó ekki alifuglakjöti
+10.11.0	Slátrun og vinnsla á kjöti, þó ekki alifuglakjöti
+10.2	Fiskvinnsla; vinnsla krabbadýra og lindýra
+10.20	Fiskvinnsla; vinnsla krabbadýra og lindýra
+10.3	Vinnsla ávaxta og grænmetis
+10.31	Vinnsla á kartöflum
+10.31.0	Vinnsla á kartöflum
+10.32	Framleiðsla á ávaxta- og grænmetissafa
+10.32.0	Framleiðsla á ávaxta- og grænmetissafa
+10.39	Önnur ótalin vinnsla ávaxta og grænmetis
+10.39.0	Önnur ótalin vinnsla ávaxta og grænmetis
+10.4	Framleiðsla á jurta- og dýraolíu og feiti
+10.41	Framleiðsla á olíu og feiti
+10.41.0	Framleiðsla á olíu og feiti
+10.42	Framleiðsla á smjörlíki og svipaðri feiti til manneldis
+10.42.0	Framleiðsla á smjörlíki og svipaðri feiti til manneldis
+10.5	Framleiðsla á mjólkurafurðum
+10.51	Mjólkurbú og ostagerð
+10.51.0	Mjólkurbú og ostagerð
+10.52	Ísgerð
+10.52.0	Ísgerð
+10.6	Framleiðsla á kornvöru, mjölva og mjölvavöru
+10.61	Framleiðsla á kornvöru
+10.61.0	Framleiðsla á kornvöru
+10.62	Framleiðsla á mjölva og mjölvavöru
+10.62.0	Framleiðsla á mjölva og mjölvavöru
+10.7	Framleiðsla á bakarís- og mjölkenndum vörum
+10.71	Framleiðsla á brauði, nýju sætabrauði og kökum
+10.71.0	Framleiðsla á brauði, nýju sætabrauði og kökum
+10.72	Framleiðsla á tvíbökum og kexi, framleiðsla á geymsluþolnu sætabrauði og kökum
+10.72.0	Framleiðsla á tvíbökum og kexi, framleiðsla á geymsluþolnu sætabrauði og kökum
+10.73	Framleiðsla á pastavörum og svipuðum vörum
+10.73.0	Framleiðsla á pastavörum og svipuðum vörum
+10.8	Framleiðsla á öðrum matvælum
+10.81	Sykurframleiðsla
+10.81.0	Sykurframleiðsla
+10.82	Framleiðsla á súkkulaði og sælgæti; kakói
+10.82.0	Framleiðsla á súkkulaði og sælgæti; kakói
+10.83	Te- og kaffivinnsla
+10.83.0	Te- og kaffivinnsla
+10.84	Framleiðsla á bragðefnum og kryddi
+10.84.0	Framleiðsla á bragðefnum og kryddi
+10.85	Framleiðsla á tilbúnum máltíðum og réttum
+10.85.0	Framleiðsla á tilbúnum máltíðum og réttum
+10.86	Framleiðsla á jafnblönduðum matvælum og sérfæði
+10.86.0	Framleiðsla á jafnblönduðum matvælum og sérfæði
+10.89	Önnur ótalin framleiðsla á matvælum
+10.89.0	Önnur ótalin framleiðsla á matvælum
+10.9	Fóðurframleiðsla
+10.91	Framleiðsla húsdýrafóðurs
+10.91.0	Framleiðsla húsdýrafóðurs
+10.92	Framleiðsla gæludýrafóðurs
+10.92.0	Framleiðsla gæludýrafóðurs
+11.0	Framleiðsla á drykkjarvörum
+11.01	Eiming, hreinsun og blöndun áfengra drykkja
+11.01.0	Eiming, hreinsun og blöndun áfengra drykkja
+11.02	Framleiðsla á víni úr þrúgum
+11.02.0	Framleiðsla á víni úr þrúgum
+11.03	Framleiðsla annarra ávaxtavína
+11.03.0	Framleiðsla annarra ávaxtavína
+11.04	Framleiðsla á öðrum óeimuðum, gerjuðum drykkjarvörum
+11.04.0	Framleiðsla á öðrum óeimuðum, gerjuðum drykkjarvörum
+11.05	Bjórgerð
+11.05.0	Bjórgerð
+11.06	Maltgerð
+11.06.0	Maltgerð
+11.07	Framleiðsla á gosdrykkjum, ölkelduvatni og öðru átöppuðu vatni
+11.07.0	Framleiðsla á gosdrykkjum, ölkelduvatni og öðru átöppuðu vatni
+12.0	Framleiðsla á tóbaksvörum
+12.00	Framleiðsla á tóbaksvörum
+12.00.0	Framleiðsla á tóbaksvörum
+13.1	Forvinnsla og spuni á textíltrefjum
+13.10	Forvinnsla og spuni á textíltrefjum
+13.10.0	Forvinnsla og spuni á textíltrefjum
+13.2	Textílvefnaður
+13.20	Textílvefnaður
+13.20.0	Textílvefnaður
+13.3	Frágangur á textílum
+13.30	Frágangur á textílum
+13.30.0	Frágangur á textílum
+13.9	Framleiðsla á annarri textílvöru
+13.91	Framleiðsla á hekluðum og prjónuðum dúk
+13.91.0	Framleiðsla á hekluðum og prjónuðum dúk
+13.92	Framleiðsla á tilbúinni spunavöru annarri en fatnaði
+13.92.0	Framleiðsla á tilbúinni spunavöru annarri en fatnaði
+13.93	Framleiðsla á gólfteppum og mottum
+13.93.0	Framleiðsla á gólfteppum og mottum
+13.94	Framleiðsla á köðlum, seglgarni og netum
+13.94.0	Framleiðsla á köðlum, seglgarni og netum
+13.95	Framleiðsla á trefjadúk og vörum úr þeim, þó ekki fatnaði
+13.95.0	Framleiðsla á trefjadúk og vörum úr þeim, þó ekki fatnaði
+13.96	Framleiðsla annarra tækni- og iðnaðartextíla
+13.96.0	Framleiðsla annarra tækni- og iðnaðartextíla
+13.99	Framleiðsla á annarri ótalinni textílvöru
+13.99.0	Framleiðsla á annarri ótalinni textílvöru
+14.1	Framleiðsla á fatnaði, þó ekki úr loðskinni
+14.11	Framleiðsla á leðurfatnaði
+14.11.0	Framleiðsla á leðurfatnaði
+14.12	Vinnufatagerð
+14.12.0	Vinnufatagerð
+14.13	Framleiðsla á öðrum yfirfatnaði
+14.13.0	Framleiðsla á öðrum yfirfatnaði
+14.14	Framleiðsla á nærfatnaði
+14.14.0	Framleiðsla á nærfatnaði
+14.19	Framleiðsla á öðrum fatnaði og fylgihlutum
+14.19.0	Framleiðsla á öðrum fatnaði og fylgihlutum
+14.2	Framleiðsla á vörum úr loðskinnum
+14.20	Framleiðsla á vörum úr loðskinnum
+14.20.0	Framleiðsla á vörum úr loðskinnum
+14.3	Framleiðsla á prjónuðum og hekluðum fatnaði
+14.31	Framleiðsla á sokkum og sokkavörum
+14.31.0	Framleiðsla á sokkum og sokkavörum
+14.39	Framleiðsla á öðrum prjónuðum og hekluðum fatnaði
+14.39.0	Framleiðsla á öðrum prjónuðum og hekluðum fatnaði
+15.1	Sútun á leðri; framleiðsla á ferðatöskum, handtöskum, reiðtygjum
+15.11	Sútun leðurs; sútun og litun á loðskinni
+15.11.0	Sútun leðurs; sútun og litun á loðskinni
+15.12	Framleiðsla á ferðatöskum, handtöskum og áþekkum vörum; reiðtygjum og skyldum vörum
+15.12.0	Framleiðsla á ferðatöskum, handtöskum og áþekkum vörum; reiðtygjum og skyldum vörum
+15.2	Framleiðsla á skófatnaði
+15.20	Framleiðsla á skófatnaði
+15.20.0	Framleiðsla á skófatnaði
+16.1	Sögun, heflun og fúavörn á viði
+16.10	Sögun, heflun og fúavörn á viði
+16.10.0	Sögun, heflun og fúavörn á viði
+16.2	Framleiðsla á vörum úr viði, korki, hálmi og fléttiefnum
+16.21	Framleiðsla á viðarspæni og plötum að grunni til úr viði
+16.21.0	Framleiðsla á viðarspæni og plötum að grunni til úr viði
+16.22	Framleiðsla á samsettum parketgólfum
+16.22.0	Framleiðsla á samsettum parketgólfum
+16.23	Framleiðsla á öðrum trésmíðavörum til bygginga
+16.23.0	Framleiðsla á öðrum trésmíðavörum til bygginga
+16.24	Framleiðsla á umbúðum úr viði
+16.24.0	Framleiðsla á umbúðum úr viði
+16.29	Framleiðsla á annarri viðarvöru; framleiðsla á vörum úr korki, hálmi og fléttiefnum
+16.29.0	Framleiðsla á annarri viðarvöru; framleiðsla á vörum úr korki, hálmi og fléttiefnum
+17.1	Framleiðsla á pappírskvoðu, pappír og pappa
+17.11	Framleiðsla á pappírskvoðu
+17.11.0	Framleiðsla á pappírskvoðu
+17.12	Framleiðsla á pappír og pappa
+17.12.0	Framleiðsla á pappír og pappa
+17.2	Framleiðsla á vörum úr pappír og pappa
+17.21	Framleiðsla á bylgjupappír og -pappa og umbúðum úr pappír og pappa
+17.21.0	Framleiðsla á bylgjupappír og -pappa og umbúðum úr pappír og pappa
+17.22	Framleiðsla á heimilis- og hreinlætisvörum úr pappír og pappa
+17.22.0	Framleiðsla á heimilis- og hreinlætisvörum úr pappír og pappa
+17.23	Framleiðsla á skrifpappír og skrifstofuvörum úr pappír og pappa
+17.23.0	Framleiðsla á skrifpappír og skrifstofuvörum úr pappír og pappa
+17.24	Framleiðsla á veggfóðri
+17.24.0	Framleiðsla á veggfóðri
+17.29	Framleiðsla á annarri pappírs- og pappavöru
+17.29.0	Framleiðsla á annarri pappírs- og pappavöru
+18.1	Prentun og tengd þjónustustarfsemi
+18.11	Prentun dagblaða
+18.11.0	Prentun dagblaða
+18.12	Önnur prentun
+18.12.0	Önnur prentun
+18.13	Undirbúningur fyrir prentun
+18.13.0	Undirbúningur fyrir prentun
+18.14	Bókband og tengd þjónusta
+18.14.0	Bókband og tengd þjónusta
+18.2	Fjölföldun upptekins efnis
+18.20	Fjölföldun upptekins efnis
+18.20.0	Fjölföldun upptekins efnis
+19.1	Koksframleiðsla
+19.10	Koksframleiðsla
+19.10.0	Koksframleiðsla
+19.2	Framleiðsla á hreinsuðum olíuvörum
+19.20	Framleiðsla á hreinsuðum olíuvörum
+19.20.0	Framleiðsla á hreinsuðum olíuvörum
+20.1	Framleiðsla á grunnefnum til efnaiðnaðar, áburði og köfnunarefn-
+20.11	Framleiðsla á iðnaðargasi
+20.11.0	Framleiðsla á iðnaðargasi
+20.12	Framleiðsla á lit og litarefnum
+20.12.0	Framleiðsla á lit og litarefnum
+20.13	Framleiðsla á öðrum ólífrænum grunnefnum til efnaiðnaðar
+20.13.0	Framleiðsla á öðrum ólífrænum grunnefnum til efnaiðnaðar
+20.14	Framleiðsla á öðrum lífrænum grunnefnum til efnaiðnaðar
+20.14.0	Framleiðsla á öðrum lífrænum grunnefnum til efnaiðnaðar
+20.15	Framleiðsla á tilbúnum áburði og köfnunarefnissamböndum
+20.15.0	Framleiðsla á tilbúnum áburði og köfnunarefnissamböndum
+20.16	Framleiðsla á plasthráefnum
+20.16.0	Framleiðsla á plasthráefnum
+20.17	Framleiðsla á syntetísku gúmmíi til úrvinnslu
+20.17.0	Framleiðsla á syntetísku gúmmíi til úrvinnslu
+20.2	Framleiðsla á skordýra- og illgresiseyði og öðrum efnum til nota í landbúnaði
+20.20	Framleiðsla á skordýra- og illgresiseyði og öðrum efnum til nota í landbúnaði
+20.20.0	Framleiðsla á skordýra- og illgresiseyði og öðrum efnum til nota í landbúnaði
+20.3	Framleiðsla á málningu, lökkum og svipuðum þekjuefnum, prentbleki og fylli- og þéttiefnum
+20.30	Framleiðsla á málningu, lökkum og svipuðum þekjuefnum, prentbleki og fylli- og þéttiefnum
+20.30.0	Framleiðsla á málningu, lökkum og svipuðum þekjuefnum, prentbleki og fylli- og þéttiefnum
+20.4	Framleiðsla á sápu, hreinsi- og þvottaefnum, hreingern-
+20.41	Framleiðsla á sápu, hreinsi- og þvottaefnum, hreingerningar- og fægiefnum
+20.41.0	Framleiðsla á sápu, hreinsi- og þvottaefnum, hreingerningar- og fægiefnum
+20.42	Framleiðsla á ilmvatni og snyrtivörum
+20.42.0	Framleiðsla á ilmvatni og snyrtivörum
+20.5	Framleiðsla á öðrum efnavörum
+20.51	Framleiðsla á sprengiefnum
+20.51.0	Framleiðsla á sprengiefnum
+20.52	Framleiðsla á lími
+20.52.0	Framleiðsla á lími
+20.53	Framleiðsla á ilmolíum
+20.53.0	Framleiðsla á ilmolíum
+20.59	Framleiðsla á annarri ótalinni efnavöru
+20.59.0	Framleiðsla á annarri ótalinni efnavöru
+20.6	Framleiðsla gerviþráðar
+20.60	Framleiðsla gerviþráðar
+20.60.0	Framleiðsla gerviþráðar
+21.1	Framleiðsla á efnum til lyfjagerðar
+21.10	Framleiðsla á efnum til lyfjagerðar
+21.10.0	Framleiðsla á efnum til lyfjagerðar
+21.2	Lyfjaframleiðsla
+21.20	Lyfjaframleiðsla
+21.20.0	Lyfjaframleiðsla
+22.1	Framleiðsla á gúmmívörum
+22.11	Framleiðsla á gúmmíhjólbörðum og hjólbarðaslöngum, sólun notaðra gúmmíhjólbarða
+22.11.0	Framleiðsla á gúmmíhjólbörðum og hjólbarðaslöngum, sólun notaðra gúmmíhjólbarða
+22.19	Framleiðsla á öðrum gúmmívörum
+22.19.0	Framleiðsla á öðrum gúmmívörum
+22.2	Framleiðsla á plastvörum
+22.21	Framleiðsla á plötum, þynnum, slöngum og prófílum úr plasti
+22.21.0	Framleiðsla á plötum, þynnum, slöngum og prófílum úr plasti
+22.22	Framleiðsla á umbúðaplasti
+22.22.1	Framleiðsla á plastvörum til nota í sjávarútvegi
+22.22.9	Framleiðsla á öðru umbúðaplasti
+22.23	Framleiðsla á byggingarvörum úr plasti
+22.23.0	Framleiðsla á byggingarvörum úr plasti
+22.29	Framleiðsla á öðrum plastvörum
+22.29.0	Framleiðsla á öðrum plastvörum
+23.1	Framleiðsla á gleri og vörum úr gleri
+23.11	Framleiðsla á flotgleri
+23.11.0	Framleiðsla á flotgleri
+23.12	Skurður og vinnsla á flotgleri
+23.12.0	Skurður og vinnsla á flotgleri
+23.13	Framleiðsla á glerílátum
+23.13.0	Framleiðsla á glerílátum
+23.14	Framleiðsla á glertrefjum
+23.14.0	Framleiðsla á glertrefjum
+23.19	Framleiðsla og vinnsla á öðru gleri, þ.m.t. glervara til tæknilegra nota
+23.19.0	Framleiðsla og vinnsla á öðru gleri, þ.m.t. glervara til tæknilegra nota
+23.2	Framleiðsla á eldföstum vörum
+23.20	Framleiðsla á eldföstum vörum
+23.20.0	Framleiðsla á eldföstum vörum
+23.3	Framleiðsla á byggingarefnum úr leir
+23.31	Framleiðsla á flísum og hellum úr leir
+23.31.0	Framleiðsla á flísum og hellum úr leir
+23.32	Framleiðsla á byggingarvörum úr brenndum leir
+23.32.0	Framleiðsla á byggingarvörum úr brenndum leir
+23.4	Framleiðsla á annarri postulíns- og leirvöru
+23.41	Framleiðsla á heimilisvörum og skrautmunum úr leir og postulíni
+23.41.0	Framleiðsla á heimilisvörum og skrautmunum úr leir og postulíni
+23.42	Framleiðsla á hreinlætistækjum úr leir og postulíni
+23.42.0	Framleiðsla á hreinlætistækjum úr leir og postulíni
+23.43	Framleiðsla á einangrurum og tengjum úr leir
+23.43.0	Framleiðsla á einangrurum og tengjum úr leir
+23.44	Framleiðsla á annarri leirvöru til tæknilegra nota
+23.44.0	Framleiðsla á annarri leirvöru til tæknilegra nota
+23.49	Framleiðsla á öðrum leirvörum
+23.49.0	Framleiðsla á öðrum leirvörum
+23.5	Framleiðsla á sementi, kalki og gifsi
+23.51	Sementsframleiðsla
+23.51.0	Sementsframleiðsla
+23.52	Kalk- og gifsframleiðsla
+23.52.0	Kalk- og gifsframleiðsla
+23.6	Framleiðsla á vörum úr steinsteypu, sementi og gifsi
+23.61	Framleiðsla á byggingarefni úr steinsteypu
+23.61.0	Framleiðsla á byggingarefni úr steinsteypu
+23.62	Framleiðsla á byggingarefni úr gifsi
+23.62.0	Framleiðsla á byggingarefni úr gifsi
+23.63	Framleiðsla á tilbúinni steinsteypu
+23.63.0	Framleiðsla á tilbúinni steinsteypu
+23.64	Framleiðsla á steinlími
+23.64.0	Framleiðsla á steinlími
+23.65	Framleiðsla á vörum úr trefjasementi
+23.65.0	Framleiðsla á vörum úr trefjasementi
+23.69	Framleiðsla á öðrum vörum úr steinsteypu, sementi og gifsi
+23.69.0	Framleiðsla á öðrum vörum úr steinsteypu, sementi og gifsi
+23.7	Steinsmíði
+23.70	Steinsmíði
+23.70.0	Steinsmíði
+23.9	Framleiðsla á öðrum vörum úr málmlausum steinefnum
+23.91	Framleiðsla á vörum til slípunar
+23.91.0	Framleiðsla á vörum til slípunar
+23.99	Framleiðsla á öðrum ótöldum vörum úr málmlausum steinefnum
+23.99.0	Framleiðsla á öðrum ótöldum vörum úr málmlausum steinefnum
+24.1	Framleiðsla á járni, stáli og járnblendi
+24.10	Framleiðsla á járni, stáli og járnblendi
+24.10.0	Framleiðsla á járni, stáli og járnblendi
+24.2	Framleiðsla á rörum, pípum, holum prófílum og tengihlutum úr stáli
+24.20	Framleiðsla á rörum, pípum, holum prófílum og tengihlutum úr stáli
+24.20.0	Framleiðsla á rörum, pípum, holum prófílum og tengihlutum úr stáli
+24.3	Framleiðsla á öðrum vörum úr frumunnu stáli
+24.31	Kalddráttur stanga
+24.31.0	Kalddráttur stanga
+24.32	Kaldvölsun flatstáls
+24.32.0	Kaldvölsun flatstáls
+24.33	Kaldmótun
+24.33.0	Kaldmótun
+24.34	Kalddráttur víra
+24.34.0	Kalddráttur víra
+24.4	Framleiðsla góðmálma og málma sem ekki innihalda járn
+24.41	Framleiðsla góðmálma
+24.41.0	Framleiðsla góðmálma
+24.42	Álframleiðsla
+24.42.0	Álframleiðsla
+24.43	Blý-, sink- og tinframleiðsla
+24.43.0	Blý-, sink- og tinframleiðsla
+24.44	Koparframleiðsla
+24.44.0	Koparframleiðsla
+24.45	Framleiðsla annarra málma sem ekki innihalda járn
+24.45.0	Framleiðsla annarra málma sem ekki innihalda járn
+24.46	Vinnsla á kjarnorkueldsneyti
+24.46.0	Vinnsla á kjarnorkueldsneyti
+24.5	Málmsteypa
+24.51	Járnsteypa
+24.51.0	Járnsteypa
+24.52	Stálsteypa
+24.52.0	Stálsteypa
+24.53	Steypa léttmálma
+24.53.0	Steypa léttmálma
+24.54	Steypa annarra málma sem ekki innihalda járn
+24.54.0	Steypa annarra málma sem ekki innihalda járn
+25.1	Framleiðsla á byggingarefni úr málmi
+25.11	Framleiðsla á burðarvirkjum og byggingareiningum úr málmi
+25.11.0	Framleiðsla á burðarvirkjum og byggingareiningum úr málmi
+25.12	Framleiðsla á hurðum og gluggum úr málmi
+25.12.0	Framleiðsla á hurðum og gluggum úr málmi
+48	Yfirlitstöflur
+25.2	Framleiðsla á geymum, kerum og ílátum úr málmi
+25.21	Framleiðsla á miðstöðvarofnum og -kötlum
+25.21.0	Framleiðsla á miðstöðvarofnum og -kötlum
+25.29	Framleiðsla á öðrum geymum, kerum og ílátum úr málmi
+25.29.0	Framleiðsla á öðrum geymum, kerum og ílátum úr málmi
+25.3	Framleiðsla á gufukötlum, þó ekki miðstöðvarkötlum
+25.30	Framleiðsla á gufukötlum, þó ekki miðstöðvarkötlum
+25.30.0	Framleiðsla á gufukötlum, þó ekki miðstöðvarkötlum
+25.4	Vopna- og skotfæraframleiðsla
+25.40	Vopna- og skotfæraframleiðsla
+25.40.0	Vopna- og skotfæraframleiðsla
+25.5	Eldsmíði og önnur málmsmíði; sindurmótun
+25.50	Eldsmíði og önnur málmsmíði; sindurmótun
+25.50.0	Eldsmíði og önnur málmsmíði; sindurmótun
+25.6	Meðhöndlun og húðun málma, vélvinnsla
+25.61	Meðhöndlun og húðun málma
+25.61.0	Meðhöndlun og húðun málma
+25.62	Vélvinnsla málma
+25.62.0	Vélvinnsla málma
+25.7	Framleiðsla á eggjárni, verkfærum og ýmiss konar járnvöru
+25.71	Framleiðsla á hnífapörum, hnífum, skærum, o.þ.h.
+25.71.0	Framleiðsla á hnífapörum, hnífum, skærum, o.þ.h.
+25.72	Framleiðsla á lásum og lömum
+25.72.0	Framleiðsla á lásum og lömum
+25.73	Framleiðsla á verkfærum, þó ekki vélknúnum
+25.73.0	Framleiðsla á verkfærum, þó ekki vélknúnum
+25.9	Framleiðsla annarra málmvara
+25.91	Framleiðsla á stáltunnum og svipuðum ílátum
+25.91.0	Framleiðsla á stáltunnum og svipuðum ílátum
+25.92	Framleiðsla á umbúðum úr léttmálmi
+25.92.0	Framleiðsla á umbúðum úr léttmálmi
+25.93	Framleiðsla á keðjum, fjöðrum og vörum úr vír
+25.93.0	Framleiðsla á keðjum, fjöðrum og vörum úr vír
+25.94	Framleiðsla á boltum og skrúfum
+25.94.0	Framleiðsla á boltum og skrúfum
+25.99	Framleiðsla á öðrum ótöldum málmvörum
+25.99.0	Framleiðsla á öðrum ótöldum málmvörum
+26.1	Framleiðsla á rafeindaíhlutum og spjöldum
+26.11	Framleiðsla á rafeindaíhlutum
+26.11.0	Framleiðsla á rafeindaíhlutum
+26.12	Framleiðsla á fullbúnum rafeindaspjöldum
+26.12.0	Framleiðsla á fullbúnum rafeindaspjöldum
+26.2	Framleiðsla á tölvum og jaðarbúnaði
+26.20	Framleiðsla á tölvum og jaðarbúnaði
+26.20.0	Framleiðsla á tölvum og jaðarbúnaði
+26.3	Framleiðsla fjarskiptabúnaðar
+26.30	Framleiðsla fjarskiptabúnaðar
+26.30.0	Framleiðsla fjarskiptabúnaðar
+26.4	Framleiðsla á sjónvarps-, útvarps- og hljómtækjum og skyldum búnaði
+26.40	Framleiðsla á sjónvarps-, útvarps- og hljómtækjum og skyldum búnaði
+26.40.0	Framleiðsla á sjónvarps-, útvarps- og hljómtækjum og skyldum búnaði
+26.5	Framleiðsla á tækjum og búnaði til mælinga, prófana og leiðsögu, úrum og klukkum
+26.51	Framleiðsla á tækjum og búnaði til mælinga, prófana og leiðsögu
+26.51.0	Framleiðsla á tækjum og búnaði til mælinga, prófana og leiðsögu
+26.52	Framleiðsla á úrum og klukkum
+26.52.0	Framleiðsla á úrum og klukkum
+26.6	Framleiðsla á búnaði til geislunar, rafmagnslækninga og rafmagnslækningameðferðar
+26.60	Framleiðsla á búnaði til geislunar, rafmagnslækninga og rafmagnslækningameðferðar
+26.60.0	Framleiðsla á búnaði til geislunar, rafmagnslækninga og rafmagnslækningameðferðar
+26.7	Framleiðsla á optískum tækjum og ljósmyndabúnaði
+26.70	Framleiðsla á optískum tækjum og ljósmyndabúnaði
+26.70.0	Framleiðsla á optískum tækjum og ljósmyndabúnaði
+26.8	Framleiðsla á segul- og optískum miðlum
+26.80	Framleiðsla á segul- og optískum miðlum
+26.80.0	Framleiðsla á segul- og optískum miðlum
+27.1	Framleiðsla á rafhreyflum, rafölum, spennubreytum og dreifi- og stjórnbúnaði fyrir rafmagn
+27.11	Framleiðsla á rafhreyflum, rafölum og spennubreytum
+27.11.0	Framleiðsla á rafhreyflum, rafölum og spennubreytum
+27.12	Framleiðsla á dreifi- og stjórnbúnaði fyrir raforku
+27.12.0	Framleiðsla á dreifi- og stjórnbúnaði fyrir raforku
+27.2	Framleiðsla rafhlaðna og rafgeyma
+27.20	Framleiðsla rafhlaðna og rafgeyma
+27.20.0	Framleiðsla rafhlaðna og rafgeyma
+27.3	Framleiðsla á leiðslum, köplum og leiðslubúnaði
+27.31	Framleiðsla á ljósleiðaraköplum
+27.31.0	Framleiðsla á ljósleiðaraköplum
+27.32	Framleiðsla á öðrum rafeinda- og rafmagnsvírum og köplum
+27.32.0	Framleiðsla á öðrum rafeinda- og rafmagnsvírum og köplum
+27.33	Framleiðsla á leiðslubúnaði
+27.33.0	Framleiðsla á leiðslubúnaði
+27.4	Framleiðsla á rafljósabúnaði
+27.40	Framleiðsla á rafljósabúnaði
+27.40.0	Framleiðsla á rafljósabúnaði
+27.5	Framleiðsla á heimilistækjum
+27.51	Framleiðsla rafknúinna heimilistækja
+27.51.0	Framleiðsla rafknúinna heimilistækja
+27.52	Framleiðsla heimilistækja, annarra en rafknúinna
+27.52.0	Framleiðsla heimilistækja, annarra en rafknúinna
+27.9	Framleiðsla á öðrum rafbúnaði
+27.90	Framleiðsla á öðrum rafbúnaði
+27.90.0	Framleiðsla á öðrum rafbúnaði
+28.1	Framleiðsla á vélum til almennra nota
+28.11	Framleiðsla hreyfla og hverfla, þó ekki í loftför, ökutæki eða vélhjól
+28.11.0	Framleiðsla hreyfla og hverfla, þó ekki í loftför, ökutæki eða vélhjól
+28.12	Framleiðsla á vökvaaflsbúnaði
+28.12.0	Framleiðsla á vökvaaflsbúnaði
+28.13	Framleiðsla á öðrum dælum og þjöppum
+28.13.0	Framleiðsla á öðrum dælum og þjöppum
+28.14	Framleiðsla á krönum og lokum
+28.14.0	Framleiðsla á krönum og lokum
+28.15	Framleiðsla á legum, tannhjólum, drifum og drifbúnaði
+28.15.0	Framleiðsla á legum, tannhjólum, drifum og drifbúnaði
+28.2	Framleiðsla á öðrum vélum til almennra nota
+28.21	Framleiðsla á ofnum, bræðsluofnum og brennurum
+28.21.0	Framleiðsla á ofnum, bræðsluofnum og brennurum
+28.22	Framleiðsla á lyftitækjum og færslubúnaði
+28.22.0	Framleiðsla á lyftitækjum og færslubúnaði
+28.23	Framleiðsla á skrifstofuvélum og –búnaði, þó ekki tölvum og jaðarbúnaði
+28.23.0	Framleiðsla á skrifstofuvélum og –búnaði, þó ekki tölvum og jaðarbúnaði
+28.24	Framleiðsla á aflknúnum handverkfærum
+28.24.0	Framleiðsla á aflknúnum handverkfærum
+28.25	Framleiðsla á kæli- og loftræstibúnaði, þó ekki til heimilisnota
+28.25.0	Framleiðsla á kæli- og loftræstibúnaði, þó ekki til heimilisnota
+28.29	Framleiðsla á öðrum ótöldum vélum til almennra nota
+28.29.0	Framleiðsla á öðrum ótöldum vélum til almennra nota
+28.3	Framleiðsla á vélum til nota í landbúnaði og skógrækt
+28.30	Framleiðsla á vélum til nota í landbúnaði og skógrækt
+28.30.0	Framleiðsla á vélum til nota í landbúnaði og skógrækt
+28.4	Framleiðsla á vélum til mótunar á málmi og smíðavélum
+28.41	Framleiðsla á vélum til mótunar á málmi
+28.41.0	Framleiðsla á vélum til mótunar á málmi
+28.49	Framleiðsla á öðrum ótöldum smíðavélum
+28.49.0	Framleiðsla á öðrum ótöldum smíðavélum
+28.9	Framleiðsla á öðrum sérhæfðum vélum
+28.91	Framleiðsla á vélum til málmvinnslu
+28.91.0	Framleiðsla á vélum til málmvinnslu
+28.92	Framleiðsla á vélum til mannvirkjagerðar, námugraftrar og vinnslu hráefna úr jörðu
+28.92.0	Framleiðsla á vélum til mannvirkjagerðar, námugraftrar og vinnslu hráefna úr jörðu
+28.93	Framleiðsla á vélum fyrir matvæla-, drykkjarvöru- og tóbaksvinnslu
+28.93.0	Framleiðsla á vélum fyrir matvæla-, drykkjarvöru- og tóbaksvinnslu
+28.94	Framleiðsla á vélum fyrir textíl-, fata- og leðurframleiðslu
+28.94.0	Framleiðsla á vélum fyrir textíl-, fata- og leðurframleiðslu
+28.95	Framleiðsla á vélum til pappírs- og pappaframleiðslu
+28.95.0	Framleiðsla á vélum til pappírs- og pappaframleiðslu
+28.96	Framleiðsla á vélum til plast- og gúmmívinnslu
+28.96.0	Framleiðsla á vélum til plast- og gúmmívinnslu
+28.99	Framleiðsla á öðrum ótöldum sérhæfðum vélum
+28.99.0	Framleiðsla á öðrum ótöldum sérhæfðum vélum
+29.1	Framleiðsla vélknúinna ökutækja
+29.10	Framleiðsla vélknúinna ökutækja
+29.10.0	Framleiðsla vélknúinna ökutækja
+29.2	Smíði yfirbygginga fyrir vélknúin ökutæki og framleiðsla tengivagna
+29.20	Smíði yfirbygginga fyrir vélknúin ökutæki og framleiðsla tengivagna
+29.20.0	Smíði yfirbygginga fyrir vélknúin ökutæki og framleiðsla tengivagna
+29.3	Framleiðsla á íhlutum og aukabúnaði í vélknúin ökutæki og hreyfla þeirra
+29.31	Framleiðsla á raf- og rafeindabúnaði í vélknúin ökutæki og hreyfla þeirra
+29.31.0	Framleiðsla á raf- og rafeindabúnaði í vélknúin ökutæki og hreyfla þeirra
+29.32	Framleiðsla á öðrum íhlutum og aukabúnaði í vélknúin ökutæki og hreyfla þeirra
+29.32.0	Framleiðsla á öðrum íhlutum og aukabúnaði í vélknúin ökutæki og hreyfla þeirra
+30.1	Skipa- og bátasmíði
+30.11	Smíði skipa og annarra fljótandi mannvirkja
+30.11.0	Smíði skipa og annarra fljótandi mannvirkja
+30.12	Smíði skemmti- og sportbáta
+30.12.0	Smíði skemmti- og sportbáta
+30.2	Framleiðsla eimreiða og járnbrautarvagna
+30.20	Framleiðsla eimreiða og járnbrautarvagna
+30.20.0	Framleiðsla eimreiða og járnbrautarvagna
+30.3	Framleiðsla á loft- og geimförum og tengdum vélbúnaði
+30.30	Framleiðsla á loft- og geimförum og tengdum vélbúnaði
+30.30.0	Framleiðsla á loft- og geimförum og tengdum vélbúnaði
+30.4	Framleiðsla á hernaðarökutækjum
+30.40	Framleiðsla á hernaðarökutækjum
+30.40.0	Framleiðsla á hernaðarökutækjum
+30.9	Framleiðsla ótalinna farartækja
+30.91	Framleiðsla vélhjóla
+30.91.0	Framleiðsla vélhjóla
+30.92	Framleiðsla á reiðhjólum, barnavögnum og farartækjum fyrir hreyfihamlaða
+30.92.0	Framleiðsla á reiðhjólum, barnavögnum og farartækjum fyrir hreyfihamlaða
+30.99	Framleiðsla annarra ótaldra farartækja
+30.99.0	Framleiðsla annarra ótaldra farartækja
+31.0	Framleiðsla á húsgögnum og innréttingum
+31.01	Framleiðsla á húsgögnum og innréttingum fyrir atvinnuhúsnæði
+31.01.0	Framleiðsla á húsgögnum og innréttingum fyrir atvinnuhúsnæði
+31.02	Framleiðsla á húsgögnum og innréttingum í eldhús
+31.02.0	Framleiðsla á húsgögnum og innréttingum í eldhús
+31.03	Framleiðsla á dýnum
+31.03.0	Framleiðsla á dýnum
+31.09	Framleiðsla á öðrum húsgögnum og innréttingum
+31.09.0	Framleiðsla á öðrum húsgögnum og innréttingum
+32.1	Smíði skartgripa, skrautmuna og skyldra vara
+32.11	Myntslátta
+32.11.0	Myntslátta
+32.12	Skartgripasmíði og skyld framleiðsla
+32.12.0	Skartgripasmíði og skyld framleiðsla
+32.13	Framleiðsla á óekta skartgripum og skyldum vörum
+32.13.0	Framleiðsla á óekta skartgripum og skyldum vörum
+32.2	Hljóðfærasmíði
+32.20	Hljóðfærasmíði
+32.20.0	Hljóðfærasmíði
+32.3	Framleiðsla á íþróttavörum
+32.30	Framleiðsla á íþróttavörum
+32.30.0	Framleiðsla á íþróttavörum
+32.4	Framleiðsla á spilum og leikföngum
+32.40	Framleiðsla á spilum og leikföngum
+32.40.0	Framleiðsla á spilum og leikföngum
+32.5	Framleiðsla á tækjum og vörum til lækninga og tannlækninga
+32.50	Framleiðsla á tækjum og vörum til lækninga og tannlækninga
+32.50.0	Framleiðsla á tækjum og vörum til lækninga og tannlækninga
+32.9	Önnur framleiðsla
+32.91	Framleiðsla á sópum og burstum
+32.91.0	Framleiðsla á sópum og burstum
+32.99	Önnur ótalin framleiðsla
+32.99.0	Önnur ótalin framleiðsla
+33.1	Viðgerðir á málmvörum, vélum og búnaði
+33.11	Viðgerðir á málmvörum
+33.11.0	Viðgerðir á málmvörum
+33.12	Viðgerðir á vélbúnaði
+33.12.0	Viðgerðir á vélbúnaði
+33.13	Viðgerðir á rafeindabúnaði og optískum tækjum
+33.13.0	Viðgerðir á rafeindabúnaði og optískum tækjum
+33.14	Viðgerðir á rafbúnaði
+33.14.0	Viðgerðir á rafbúnaði
+33.15	Viðgerðir og viðhald á skipum og bátum
+33.15.0	Viðgerðir og viðhald á skipum og bátum
+33.16	Viðgerðir og viðhald á loftförum og geimförum
+33.16.0	Viðgerðir og viðhald á loftförum og geimförum
+33.17	Viðgerðir og viðhald á öðrum ótöldum flutningatækjum
+33.17.0	Viðgerðir og viðhald á öðrum ótöldum flutningatækjum
+33.19	Viðgerðir á öðrum búnaði
+33.19.0	Viðgerðir á öðrum búnaði
+33.2	Uppsetning á vélum og búnaði til nota í atvinnuskyni
+33.20	Uppsetning á vélum og búnaði til nota í atvinnuskyni
+33.20.0	Uppsetning á vélum og búnaði til nota í atvinnuskyni
+50	Yfirlitstöflur
+35.1	Raforkuframleiðsla, flutningur og dreifing
+35.11	Framleiðsla rafmagns
+35.11.0	Framleiðsla rafmagns
+35.12	Flutningur rafmagns
+35.12.0	Flutningur rafmagns
+35.13	Dreifing rafmagns
+35.13.0	Dreifing rafmagns
+35.14	Viðskipti með rafmagn
+35.14.0	Viðskipti með rafmagn
+35.2	Gasframleiðsla; dreifing á loftkenndu eldsneyti um leiðslur
+35.21	Gasframleiðsla
+35.21.0	Gasframleiðsla
+35.22	Dreifing á loftkenndu eldsneyti um leiðslur
+35.22.0	Dreifing á loftkenndu eldsneyti um leiðslur
+35.23	Viðskipti með gas um leiðslur
+35.23.0	Viðskipti með gas um leiðslur
+35.3	Hitaveita; kæli- og loftræstiveita
+35.30	Hitaveita; kæli- og loftræstiveita
+35.30.0	Hitaveita; kæli- og loftræstiveita
+36.0	Vatnsveita, öflun og meðferð vatns
+36.00	Vatnsveita, öflun og meðferð vatns
+36.00.0	Vatnsveita, öflun og meðferð vatns
+37.0	Fráveita
+37.00	Fráveita
+37.00.0	Fráveita
+38.1	Sorphirða
+38.11	Söfnun hættulítils sorps
+38.11.0	Söfnun hættulítils sorps
+38.12	Söfnun hættulegs úrgangs
+38.12.0	Söfnun hættulegs úrgangs
+38.2	Meðhöndlun og förgun úrgangs
+38.21	Meðhöndlun og förgun hættulítils sorps
+38.21.0	Meðhöndlun og förgun hættulítils sorps
+38.22	Meðhöndlun og förgun hættulegs úrgangs
+38.22.0	Meðhöndlun og förgun hættulegs úrgangs
+38.3	Endurnýting efnis
+38.31	Niðurrif á ónýtum hlutum
+38.31.0	Niðurrif á ónýtum hlutum
+38.32	Endurnýting flokkaðra efna
+38.32.0	Endurnýting flokkaðra efna
+39	Afmengun og önnur þjónusta við meðhöndlun úrgangs
+39.0	Afmengun og önnur þjónusta við meðhöndlun úrgangs
+39.00	Afmengun og önnur þjónusta við meðhöndlun úrgangs
+39.00.0	Afmengun og önnur þjónusta við meðhöndlun úrgangs
+41	Bygging húsnæðis; þróun byggingarverkefna
+41.1	Þróun byggingarverkefna
+41.10	Þróun byggingarverkefna
+41.10.0	Þróun byggingarverkefna
+41.2	Bygging íbúðar- og atvinnuhúsnæðis
+41.20	Bygging íbúðar- og atvinnuhúsnæðis
+41.20.0	Bygging íbúðar- og atvinnuhúsnæðis
+42	Mannvirkjagerð
+42.1	Vegagerð og lagning járnbrauta
+42.11	Vegagerð
+42.11.0	Vegagerð
+42.12	Lagning járnbrauta og neðanjarðarjárnbrauta
+42.12.0	Lagning járnbrauta og neðanjarðarjárnbrauta
+42.13	Brúarsmíði og jarðgangagerð
+42.13.0	Brúarsmíði og jarðgangagerð
+42.2	Gerð þjónustumannvirkja
+42.21	Gerð þjónustumannvirkja fyrir vatn
+42.21.0	Gerð þjónustumannvirkja fyrir vatn
+42.22	Bygging þjónustumannvirkja fyrir rafmagn og fjarskipti
+42.22.0	Bygging þjónustumannvirkja fyrir rafmagn og fjarskipti
+42.9	Bygging annarra mannvirkja
+42.91	Gerð vatnsmannvirkja
+42.91.0	Gerð vatnsmannvirkja
+42.99	Bygging annarra ótalinna mannvirkja
+42.99.0	Bygging annarra ótalinna mannvirkja
+43	Sérhæfð byggingarstarfsemi
+43.1	Niðurrif og undirbúningur byggingarsvæðis
+43.11	Niðurrif
+43.11.0	Niðurrif
+43.12	Undirbúningsvinna á byggingarsvæði
+43.12.0	Undirbúningsvinna á byggingarsvæði
+43.13	Tilraunaboranir og borvinna
+43.13.0	Tilraunaboranir og borvinna
+43.2	Raflagnir, pípulagnir og önnur starfsemi við uppsetningu í byggingariðnaði
+43.21	Raflagnir
+43.21.0	Raflagnir
+43.22	Pípulagnir, uppsetning hitunar- og loftræstikerfa
+43.22.0	Pípulagnir, uppsetning hitunar- og loftræstikerfa
+43.29	Önnur uppsetning í mannvirki
+43.29.0	Önnur uppsetning í mannvirki
+43.3	Frágangur bygginga
+43.31	Múrhúðun
+43.31.0	Múrhúðun
+43.32	Uppsetning innréttinga
+43.32.0	Uppsetning innréttinga
+43.33	Lagning gólfefna og veggefna
+43.33.0	Lagning gólfefna og veggefna
+43.34	Málningarvinna og glerjun
+43.34.1	Málningarvinna
+43.34.2	Glerjun
+43.39	Annar frágangur bygginga
+43.39.0	Annar frágangur bygginga
+43.9	Önnur sérhæfð byggingarstarfsemi
+43.91	Vinna við þök
+43.91.0	Vinna við þök
+43.99	Önnur ótalin sérhæfð byggingarstarfsemi
+43.99.0	Önnur ótalin sérhæfð byggingarstarfsemi
+45	Sala, viðgerðir og viðhald á vélknúnum ökutækjum og tengivögnum
+45.1	Sala vélknúinna ökutækja, þó ekki vélhjóla
+45.11	Bílasala
+45.11.0	Bílasala
+45.19	Sala á öðrum vélknúnum ökutækjum og tengivögnum, þó ekki vélhjólum
+45.19.1	Sala á húsbílum og húsvögnum
+45.19.9	Sala á öðrum ótöldum vélknúnum ökutækjum og tengivögnum
+45.2	Bílaviðgerðir og viðhald
+45.20	Bílaviðgerðir og viðhald
+45.20.1	Almenn bílaverkstæði
+45.20.2	Bílaréttingar og -sprautun
+45.20.3	Dekkjaverkstæði og smurstöðvar
+45.20.4	Bón- og þvottastöðvar
+45.3	Sala varahluta og aukabúnaðar í bíla
+45.31	Heildverslun með varahluti og aukabúnað í bíla
+45.31.0	Heildverslun með varahluti og aukabúnað í bíla
+45.32	Smásala á varahlutum og aukabúnaði í bíla
+45.32.0	Smásala á varahlutum og aukabúnaði í bíla
+45.4	Sala, viðhald og viðgerðir vélhjóla og hluta og aukabúnaðar til þeirra
+45.40	Sala, viðhald og viðgerðir vélhjóla og hluta og aukabúnaðar til þeirra
+45.40.0	Sala, viðhald og viðgerðir vélhjóla og hluta og aukabúnaðar til þeirra
+46.1	Umboðsverslun gegn þóknun eða samkvæmt samningi
+46.11	Umboðsverslun með hráefni úr landbúnaði, lifandi dýr, textílhráefni og hálfunna vöru
+46.11.0	Umboðsverslun með hráefni úr landbúnaði, lifandi dýr, textílhráefni og hálfunna vöru
+46.12	Umboðsverslun með eldsneyti, málmgrýti, málma og íðefni til iðnaðarnota
+46.12.0	Umboðsverslun með eldsneyti, málmgrýti, málma og íðefni til iðnaðarnota
+46.13	Umboðsverslun með timbur og byggingarefni
+46.13.0	Umboðsverslun með timbur og byggingarefni
+46.14	Umboðsverslun með vélar, iðnaðarvélar, skip og loftför
+46.14.0	Umboðsverslun með vélar, iðnaðarvélar, skip og loftför
+46.15	Umboðsverslun með húsgögn, heimilisbúnað og járnvörur
+46.15.0	Umboðsverslun með húsgögn, heimilisbúnað og járnvörur
+46.16	Umboðsverslun með textílefni, fatnað, loðfelda, skófatnað og leðurvörur
+46.16.0	Umboðsverslun með textílefni, fatnað, loðfelda, skófatnað og leðurvörur
+46.17	Umboðsverslun með matvöru, drykkjarvöru og tóbak
+46.17.1	Umboðsverslun með fisk og fiskafurðir
+46.17.2	Fiskmarkaðir
+46.17.9	Umboðsverslun með aðra matvöru, drykkjarvöru og tóbak
+46.18	Umboðsverslun sem sérhæfir sig í sölu á öðrum tilteknum vörum eða vöruflokkum
+46.18.0	Umboðsverslun sem sérhæfir sig í sölu á öðrum tilteknum vörum eða vöruflokkum
+46.19	Blönduð umboðsverslun
+46.19.0	Blönduð umboðsverslun
+46.2	Heildverslun með hráefni úr landbúnaði og lifandi dýr
+46.21	Heildverslun með korn, óunnið tóbak, fræ og dýrafóður
+46.21.0	Heildverslun með korn, óunnið tóbak, fræ og dýrafóður
+46.22	Heildverslun með blóm og plöntur
+46.22.0	Heildverslun með blóm og plöntur
+46.23	Heildverslun með lifandi dýr
+46.23.0	Heildverslun með lifandi dýr
+46.24	Heildverslun með húðir, skinn og leður
+46.24.0	Heildverslun með húðir, skinn og leður
+46.3	Heildverslun með matvæli, drykkjarvöru og tóbak
+46.31	Heildverslun með ávexti og grænmeti
+46.31.0	Heildverslun með ávexti og grænmeti
+46.32	Heildverslun með kjöt og kjötvöru
+46.32.0	Heildverslun með kjöt og kjötvöru
+46.33	Heildverslun með mjólkurafurðir, egg, matarolíu og -feiti
+46.33.0	Heildverslun með mjólkurafurðir, egg, matarolíu og -feiti
+46.34	Heildverslun með drykkjarvörur
+46.34.0	Heildverslun með drykkjarvörur
+46.35	Heildverslun með tóbaksvöru
+46.35.0	Heildverslun með tóbaksvöru
+46.36	Heildverslun með sykur, súkkulaði og sælgæti
+46.36.0	Heildverslun með sykur, súkkulaði og sælgæti
+46.37	Heildverslun með kaffi, te, kakó og krydd
+46.37.0	Heildverslun með kaffi, te, kakó og krydd
+46.38	Heildverslun með fisk og önnur matvæli
+46.38.1	Heildverslun með fisk og fiskafurðir
+46.38.9	Heildverslun með önnur ótalin matvæli
+46.39	Blönduð heildverslun með matvæli, drykkjarvöru og tóbak
+46.39.0	Blönduð heildverslun með matvæli, drykkjarvöru og tóbak
+46.4	Heildverslun með heimilisbúnað
+46.41	Heildverslun með textílvöru
+46.41.0	Heildverslun með textílvöru
+46.42	Heildverslun með fatnað og skófatnað
+46.42.0	Heildverslun með fatnað og skófatnað
+46.43	Heildverslun með heimilistæki, útvörp, sjónvörp og tengdar vörur
+46.43.0	Heildverslun með heimilistæki, útvörp, sjónvörp og tengdar vörur
+46.44	Heildverslun með postulín, glervöru og hreingerningarefni
+46.44.1	Heildverslun með postulín og glervöru
+52	Yfirlitstöflur
+46.44.2	Heildverslun með hreingerningarefni
+46.45	Heildverslun með ilmvötn og snyrtivörur
+46.45.0	Heildverslun með ilmvötn og snyrtivörur
+46.46	Heildverslun með lyf og lækningavörur
+46.46.0	Heildverslun með lyf og lækningavörur
+46.47	Heildverslun með húsgögn, teppi og ljósabúnað
+46.47.0	Heildverslun með húsgögn, teppi og ljósabúnað
+46.48	Heildverslun með úr og skartgripi
+46.48.0	Heildverslun með úr og skartgripi
+46.49	Heildverslun með aðrar vörur til heimilisnota
+46.49.0	Heildverslun með aðrar vörur til heimilisnota
+46.5	Heildverslun með upplýsinga- og fjarskiptatæki
+46.51	Heildverslun með tölvur, jaðartæki fyrir tölvur og hugbúnað
+46.51.0	Heildverslun með tölvur, jaðartæki fyrir tölvur og hugbúnað
+46.52	Heildverslun með rafeinda- og fjarskiptabúnað og tengda hluti
+46.52.0	Heildverslun með rafeinda- og fjarskiptabúnað og tengda hluti
+46.6	Heildverslun með aðrar vélar, tæki og hluti til þeirra
+46.61	Heildverslun með landbúnaðarvélar, -tæki og hluti til þeirra
+46.61.0	Heildverslun með landbúnaðarvélar, -tæki og hluti til þeirra
+46.62	Heildverslun með smíðavélar
+46.62.0	Heildverslun með smíðavélar
+46.63	Heildverslun með vélbúnað til námavinnslu, byggingarstarfsemi og mannvirkjagerðar
+46.63.0	Heildverslun með vélbúnað til námavinnslu, byggingarstarfsemi og mannvirkjagerðar
+46.64	Heildverslun með vélar til textíliðnaðar, sauma- og prjónavélar
+46.64.0	Heildverslun með vélar til textíliðnaðar, sauma- og prjónavélar
+46.65	Heildverslun með skrifstofuhúsgögn
+46.65.0	Heildverslun með skrifstofuhúsgögn
+46.66	Heildverslun með aðrar skrifstofuvélar og tæki
+46.66.0	Heildverslun með aðrar skrifstofuvélar og tæki
+46.69	Heildverslun með aðrar vélar og tæki
+46.69.1	Heildverslun með skipsbúnað, veiðarfæri og fiskvinnsluvélar
+46.69.9	Heildverslun með aðrar ótaldar vélar og tæki
+46.7	Önnur sérhæfð heildverslun
+46.71	Heildverslun með fast, fljótandi og loftkennt eldsneyti og skyldar vörur
+46.71.0	Heildverslun með fast, fljótandi og loftkennt eldsneyti og skyldar vörur
+46.72	Heildverslun með málma og málmgrýti
+46.72.0	Heildverslun með málma og málmgrýti
+46.73	Heildverslun með timbur, byggingarefni og hreinlætistæki
+46.73.0	Heildverslun með timbur, byggingarefni og hreinlætistæki
+46.74	Heildverslun með járnvöru, búnað til pípu- og hitalagna og hluti til þeirra
+46.74.0	Heildverslun með járnvöru, búnað til pípu- og hitalagna og hluti til þeirra
+46.75	Heildverslun með efnavörur
+46.75.0	Heildverslun með efnavörur
+46.76	Heildverslun með aðrar hálfunnar vörur
+46.76.0	Heildverslun með aðrar hálfunnar vörur
+46.77	Heildverslun með úrgangsefni og brotajárn
+46.77.0	Heildverslun með úrgangsefni og brotajárn
+46.90	Blönduð heildverslun
+46.90.0	Blönduð heildverslun
+47	Smásöluverslun, að undanskildum vélknúnum ökutækjum
+47.1	Blönduð smásala
+47.11	Stórmarkaðir og matvöruverslanir
+47.11.1	Stórmarkaðir og matvöruverslanir
+47.11.2	Söluturnar
+47.19	Önnur blönduð smásala
+47.19.0	Önnur blönduð smásala
+47.2	Smásala á matvöru, drykkjarvöru og tóbaki í sérverslunum
+47.21	Smásala á ávöxtum og grænmeti í sérverslunum
+47.21.0	Smásala á ávöxtum og grænmeti í sérverslunum
+47.22	Smásala á kjöti og kjötvöru í sérverslunum
+47.22.0	Smásala á kjöti og kjötvöru í sérverslunum
+47.23	Fiskbúðir
+47.23.0	Fiskbúðir
+47.24	Smásala á brauði, kökum, sætabrauði og sælgæti í sérverslunum
+47.24.0	Smásala á brauði, kökum, sætabrauði og sælgæti í sérverslunum
+47.25	Smásala á drykkjarvöru í sérverslunum
+47.25.0	Smásala á drykkjarvöru í sérverslunum
+47.26	Smásala á tóbaksvörum í sérverslunum
+47.26.0	Smásala á tóbaksvörum í sérverslunum
+47.29	Önnur smásala á matvælum í sérverslunum
+47.29.0	Önnur smásala á matvælum í sérverslunum
+47.3	Bensínstöðvar
+47.30	Bensínstöðvar
+47.30.0	Bensínstöðvar
+47.4	Smásala á upplýsinga- og fjarskiptabúnaði í sérverslunum
+47.41	Smásala á tölvum, jaðarbúnaði og hugbúnaði í sérverslunum
+47.41.0	Smásala á tölvum, jaðarbúnaði og hugbúnaði í sérverslunum
+47.42	Smásala á fjarskiptabúnaði í sérverslunum
+47.42.0	Smásala á fjarskiptabúnaði í sérverslunum
+47.43	Smásala á hljóð- og myndbandsbúnaði í sérverslunum
+47.43.0	Smásala á hljóð- og myndbandsbúnaði í sérverslunum
+47.5	Smásala á öðrum heimilisbúnaði í sérverslunum
+47.51	Smásala á textílvörum í sérverslunum
+47.51.0	Smásala á textílvörum í sérverslunum
+47.52	Smásala á járn- og byggingarvöru, málningu og gleri í sérverslunum
+47.52.1	Smásala á járn- og byggingarvöru í sérverslunum
+47.52.2	Smásala á málningu í sérverslunum
+47.53	Smásala á teppum, mottum, gluggatjöldum, vegg- og gólfefnum í sérverslunum
+47.53.0	Smásala á teppum, mottum, gluggatjöldum, vegg- og gólfefnum í sérverslunum
+47.54	Smásala á heimilistækjum í sérverslunum
+47.54.0	Smásala á heimilistækjum í sérverslunum
+47.59	Smásala á húsgögnum, ljósabúnaði og öðrum ótöldum heimilisbúnaði í sérverslunum
+47.59.1	Smásala á húsgögnum í sérverslunum
+47.59.2	Smásala á ljósabúnaði í sérverslunum
+47.59.3	Smásala á hljóðfærum í sérverslunum
+47.59.9	Smásala á öðrum ótöldum heimilisbúnaði í sérverslunum
+47.6	Smásala á vörum sem tengjast menningu og afþreyingu í sérverslunum
+47.61	Smásala á bókum í sérverslunum
+47.61.0	Smásala á bókum í sérverslunum
+47.62	Smásala á dagblöðum og ritföngum í sérverslunum
+47.62.0	Smásala á dagblöðum og ritföngum í sérverslunum
+47.63	Smásala á tónlistar- og myndupptökum í sérverslunum
+47.63.0	Smásala á tónlistar- og myndupptökum í sérverslunum
+47.64	Smásala á íþrótta- og tómstundabúnaði í sérverslunum
+47.64.0	Smásala á íþrótta- og tómstundabúnaði í sérverslunum
+47.65	Smásala á spilum og leikföngum í sérverslunum
+47.65.0	Smásala á spilum og leikföngum í sérverslunum
+47.7	Smásala á öðrum vörum í sérverslunum
+47.71	Smásala á fatnaði í sérverslunum
+47.71.1	Fataverslanir
+47.71.2	Barnafataverslanir
+47.72	Smásala á skófatnaði og leðurvörum í sérverslunum
+47.72.1	Smásala á skófatnaði í sérverslunum
+47.72.2	Smásala á leðurvörum í sérverslunum
+47.73	Lyfjaverslanir
+47.73.0	Lyfjaverslanir
+47.74	Smásala á lækninga- og hjúkrunarvörum í sérverslunum
+47.74.0	Smásala á lækninga- og hjúkrunarvörum í sérverslunum
+47.75	Smásala á snyrtivörum og sápum í sérverslunum
+47.75.0	Smásala á snyrtivörum og sápum í sérverslunum
+47.76	Smásala á blómum, plöntum, fræjum, áburði, gæludýrum og gæludýrafóðri í sérverslunum
+47.76.1	Smásala á blómum, plöntum, fræjum og áburði í sérverslunum
+47.76.2	Smásala á gæludýrum og gæludýrafóðri í sérverslunum
+47.77	Smásala á úrum og skartgripum í sérverslunum
+47.77.0	Smásala á úrum og skartgripum í sérverslunum
+47.78	Önnur smásala á nýjum vörum í sérverslunum
+47.78.1	Smásala á gleraugum og sjóntækjum í sérverslunum
+47.78.2	Smásala á ljósmyndavörum í sérverslunum
+47.78.3	Starfsemi listmunahúsa og listaverkasala
+47.78.9	Önnur ótalin smásala á nýjum vörum í sérverslunum
+47.79	Smásala á notuðum vörum í verslunum
+47.79.0	Smásala á notuðum vörum í verslunum
+47.8	Smásala úr söluvögnum og á mörkuðum
+47.81	Smásala á mat-, drykkjar- og tóbaksvörum úr söluvögnum og á mörkuðum
+47.81.0	Smásala á mat-, drykkjar- og tóbaksvörum úr söluvögnum og á mörkuðum
+47.82	Smásala á textílvörum, fatnaði og skófatnaði úr söluvögnum og á mörkuðum
+47.82.0	Smásala á textílvörum, fatnaði og skófatnaði úr söluvögnum og á mörkuðum
+47.89	Smásala á öðrum vörum úr söluvögnum og á mörkuðum
+47.89.0	Smásala á öðrum vörum úr söluvögnum og á mörkuðum
+47.9	Smásala, ekki í verslunum, úr söluvögnum eða á mörkuðum
+47.91	Smásala póstverslana eða um Netið
+47.91.0	Smásala póstverslana eða um Netið
+47.99	Önnur smásala, ekki í verslunum, úr söluvögnum eða á mörkuðum
+47.99.0	Önnur smásala, ekki í verslunum, úr söluvögnum eða á mörkuðum
+49	Flutningar á landi og eftir leiðslum
+49.1	Farþegaflutningar með járnbrautarlestum milli borga
+49.10	Farþegaflutningar með járnbrautarlestum milli borga
+49.10.0	Farþegaflutningar með járnbrautarlestum milli borga
+49.2	Vöruflutningar með járnbrautarlestum
+49.20	Vöruflutningar með járnbrautarlestum
+49.20.0	Vöruflutningar með járnbrautarlestum
+49.3	Aðrir farþegaflutningar á landi
+49.31	Farþegaflutningar á landi, innanbæjar og í úthverfum
+49.31.0	Farþegaflutningar á landi, innanbæjar og í úthverfum
+49.32	Rekstur leigubíla
+49.32.0	Rekstur leigubíla
+49.39	Aðrir farþegaflutningar á landi
+49.39.0	Aðrir farþegaflutningar á landi
+49.4	Vöruflutningar á vegum og flutningsþjónusta
+49.41	Vöruflutningar á vegum
+49.41.1	Akstur sendibíla
+49.41.2	Akstur vörubíla
+49.41.9	Aðrir vöruflutningar á vegum
+49.42	Flutningsþjónusta
+49.42.0	Flutningsþjónusta
+49.5	Flutningar eftir leiðslum
+49.50	Flutningar eftir leiðslum
+49.50.0	Flutningar eftir leiðslum
+50.1	Millilanda- og strandsiglingar með farþega
+50.10	Millilanda- og strandsiglingar með farþega
+50.10.0	Millilanda- og strandsiglingar með farþega
+50.2	Millilanda- og strandsiglingar með vörur
+50.20	Millilanda- og strandsiglingar með vörur
+50.20.0	Millilanda- og strandsiglingar með vörur
+50.3	Farþegaflutningar á skipgengum vatnaleiðum
+50.30	Farþegaflutningar á skipgengum vatnaleiðum
+50.30.0	Farþegaflutningar á skipgengum vatnaleiðum
+50.4	Vöruflutningar á skipgengum vatnaleiðum
+50.40	Vöruflutningar á skipgengum vatnaleiðum
+50.40.0	Vöruflutningar á skipgengum vatnaleiðum
+51	Flutningar með flugi
+51.1	Farþegaflutningar með flugi
+51.10	Farþegaflutningar með flugi
+51.10.1	Farþegaflutningar með áætlunarflugi
+51.10.2	Farþegaflutningar með leiguflugi
+51.2	Vöruflutningar með flugi og geimferðir
+51.21	Vöruflutningar með flugi
+51.21.0	Vöruflutningar með flugi
+51.22	Geimferðir
+51.22.0	Geimferðir
+52.1	Vörugeymsla
+52.10	Vörugeymsla
+52.10.0	Vörugeymsla
+52.2	Stoðstarfsemi fyrir flutninga
+52.21	Þjónustustarfsemi tengd flutningum á landi
+52.21.0	Þjónustustarfsemi tengd flutningum á landi
+54	Yfirlitstöflur
+52.22	Þjónustustarfsemi tengd flutningum á sjó og vatni
+52.22.0	Þjónustustarfsemi tengd flutningum á sjó og vatni
+52.23	Þjónustustarfsemi tengd flutningum með flugi
+52.23.0	Þjónustustarfsemi tengd flutningum með flugi
+52.24	Vöruafgreiðsla
+52.24.0	Vöruafgreiðsla
+52.29	Önnur þjónusta tengd flutningum
+52.29.0	Önnur þjónusta tengd flutningum
+53	Póst- og boðberaþjónusta
+53.1	Almenn póstþjónusta
+53.10	Almenn póstþjónusta
+53.10.0	Almenn póstþjónusta
+53.2	Önnur póst- og boðberaþjónusta
+53.20	Önnur póst- og boðberaþjónusta
+53.20.0	Önnur póst- og boðberaþjónusta
+55	Rekstur gististaða
+55.1	Hótel og gistiheimili
+55.10	Hótel og gistiheimili
+55.10.1	Hótel og gistiheimili með veitingaþjónustu
+55.10.2	Hótel og gistiheimili án veitingaþjónustu
+55.2	Orlofsdvalarstaðir og annars konar gistiaðstaða
+55.20	Orlofsdvalarstaðir og annars konar gistiaðstaða
+55.20.0	Orlofsdvalarstaðir og annars konar gistiaðstaða
+55.3	Tjaldsvæði, svæði fyrir húsbíla og hjólhýsi
+55.30	Tjaldsvæði, svæði fyrir húsbíla og hjólhýsi
+55.30.0	Tjaldsvæði, svæði fyrir húsbíla og hjólhýsi
+55.9	Önnur gistiaðstaða
+55.90	Önnur gistiaðstaða
+55.90.0	Önnur gistiaðstaða
+56	Veitingasala og -þjónusta
+56.1	Veitingastaðir
+56.10	Veitingastaðir
+56.10.0	Veitingastaðir
+56.2	Veisluþjónusta og önnur veitingaþjónusta
+56.21	Veisluþjónusta
+56.21.0	Veisluþjónusta
+56.29	Önnur ótalin veitingaþjónusta
+56.29.0	Önnur ótalin veitingaþjónusta
+56.3	Krár, kaffihús og dansstaðir o.þ.h.
+56.30	Krár, kaffihús og dansstaðir o.þ.h.
+56.30.0	Krár, kaffihús og dansstaðir o.þ.h.
+58	Útgáfustarfsemi
+58.1	Bókaútgáfa, tímaritaútgáfa og önnur útgáfustarfsemi
+58.11	Bókaútgáfa
+58.11.0	Bókaútgáfa
+58.12	Útgáfa skráa og póstlista
+58.12.0	Útgáfa skráa og póstlista
+58.13	Dagblaðaútgáfa
+58.13.0	Dagblaðaútgáfa
+58.14	Tímaritaútgáfa
+58.14.0	Tímaritaútgáfa
+58.19	Önnur útgáfustarfsemi
+58.19.0	Önnur útgáfustarfsemi
+58.2	Hugbúnaðarútgáfa
+58.21	Útgáfa tölvuleikja
+58.21.0	Útgáfa tölvuleikja
+58.29	Önnur hugbúnaðarútgáfa
+58.29.0	Önnur hugbúnaðarútgáfa
+59	Framleiðsla á kvikmyndum, myndböndum og sjónvarpsefni;
+59.1	Starfsemi á sviði kvikmynda, myndbanda og sjónvarpsefnis
+59.11	Framleiðsla á kvikmyndum, myndböndum og sjónvarpsefni
+59.11.0	Framleiðsla á kvikmyndum, myndböndum og sjónvarpsefni
+59.12	Eftirvinnsla kvikmynda, myndbanda og sjónvarpsefnis
+59.12.0	Eftirvinnsla kvikmynda, myndbanda og sjónvarpsefnis
+59.13	Dreifing á kvikmyndum, myndböndum og sjónvarpsefni
+59.13.0	Dreifing á kvikmyndum, myndböndum og sjónvarpsefni
+59.14	Kvikmyndasýningar
+59.14.0	Kvikmyndasýningar
+59.2	Hljóðupptaka og tónlistarútgáfa
+59.20	Hljóðupptaka og tónlistarútgáfa
+59.20.0	Hljóðupptaka og tónlistarútgáfa
+60	Útvarps- og sjónvarpsútsending; dagskrárgerð
+60.1	Útvarpsútsending og dagskrárgerð
+60.10	Útvarpsútsending og dagskrárgerð
+60.10.0	Útvarpsútsending og dagskrárgerð
+60.2	Sjónvarpsútsendingar og dagskrárgerð
+60.20	Sjónvarpsútsendingar og dagskrárgerð
+60.20.0	Sjónvarpsútsendingar og dagskrárgerð
+61	Fjarskipti
+61.1	Fjarskipti um streng
+61.10	Fjarskipti um streng
+61.10.0	Fjarskipti um streng
+61.2	Þráðlaus fjarskipti
+61.20	Þráðlaus fjarskipti
+61.20.0	Þráðlaus fjarskipti
+61.3	Gervihnattafjarskipti
+61.30	Gervihnattafjarskipti
+61.30.0	Gervihnattafjarskipti
+61.9	Önnur fjarskiptastarfsemi
+61.90	Önnur fjarskiptastarfsemi
+61.90.0	Önnur fjarskiptastarfsemi
+62	Þjónustustarfsemi á sviði upplýsingatækni
+62.0	Þjónustustarfsemi á sviði upplýsingatækni
+62.01	Hugbúnaðargerð
+62.01.0	Hugbúnaðargerð
+62.02	Ráðgjafarstarfsemi á sviði upplýsingatækni
+62.02.0	Ráðgjafarstarfsemi á sviði upplýsingatækni
+62.03	Rekstur tölvukerfa
+62.03.0	Rekstur tölvukerfa
+62.09	Önnur þjónustustarfsemi á sviði upplýsingatækni
+62.09.0	Önnur þjónustustarfsemi á sviði upplýsingatækni
+63	Starfsemi á sviði upplýsingaþjónustu
+63.1	Gagnavinnsla, hýsing og tengd starfsemi, vefgáttir
+63.11	Gagnavinnsla, hýsing og tengd starfsemi
+63.11.0	Gagnavinnsla, hýsing og tengd starfsemi
+63.12	Vefgáttir
+63.12.0	Vefgáttir
+63.9	Önnur starfsemi á sviði upplýsingaþjónustu
+63.91	Starfsemi fréttastofa
+63.91.0	Starfsemi fréttastofa
+63.99	Önnur ótalin starfsemi á sviði upplýsingaþjónustu
+63.99.0	Önnur ótalin starfsemi á sviði upplýsingaþjónustu
+64	Fjármálaþjónusta, þó ekki starfsemi vátryggingafélaga og lífeyrissjóða
+64.1	Fjármálafyrirtæki
+64.11	Starfsemi seðlabanka
+64.11.0	Starfsemi seðlabanka
+64.19	Önnur fjármálafyrirtæki
+64.19.0	Önnur fjármálafyrirtæki
+64.2	Starfsemi eignarhaldsfélaga
+64.20	Starfsemi eignarhaldsfélaga
+64.20.0	Starfsemi eignarhaldsfélaga
+64.3	Fjárvörslusjóðir, sjóðir og önnur sérhæfð fjársýslufélög
+64.30	Fjárvörslusjóðir, sjóðir og önnur sérhæfð fjársýslufélög
+64.30.0	Fjárvörslusjóðir, sjóðir og önnur sérhæfð fjársýslufélög
+64.9	Önnur fjármálaþjónusta, þó ekki vátryggingafélög og lífeyrissjóðir
+64.91	Fjármögnunarleiga
+64.91.0	Fjármögnunarleiga
+64.92	Önnur lánaþjónusta
+64.92.0	Önnur lánaþjónusta
+64.99	Önnur ótalin fjármálaþjónusta, þó ekki vátryggingafélög og lífeyrissjóði
+64.99.0	Önnur ótalin fjármálaþjónusta, þó ekki vátryggingafélög og lífeyrissjóði
+65	Vátryggingafélög, endurtryggingafélög og lífeyrissjóðir,
+65.1	Vátryggingar
+65.11	Líftryggingar
+65.11.0	Líftryggingar
+65.12	Skaðatryggingar
+65.12.0	Skaðatryggingar
+65.2	Endurtryggingar
+65.20	Endurtryggingar
+65.20.0	Endurtryggingar
+65.3	Lífeyrissjóðir
+65.30	Lífeyrissjóðir
+65.30.0	Lífeyrissjóðir
+66	Starfsemi tengd fjármálaþjónustu og vátryggingum
+66.1	Starfsemi tengd fjármálaþjónustu, þó ekki þjónusta vátryggingafélaga og lífeyrissjóða
+66.11	Stjórnun fjármálamarkaða
+66.11.0	Stjórnun fjármálamarkaða
+66.12	Starfsemi við miðlun verðbréfa og hrávörusamninga
+66.12.0	Starfsemi við miðlun verðbréfa og hrávörusamninga
+66.19	Önnur ótalin starfsemi tengd fjármálaþjónustu, þó ekki vátryggingafélögum og lífeyrissjóðum
+66.19.0	Önnur ótalin starfsemi tengd fjármálaþjónustu, þó ekki vátryggingafélögum og lífeyrissjóðum
+66.2	Starfsemi tengd vátryggingum og lífeyrissjóðum
+66.21	Áhættu- og tjónamat
+66.21.0	Áhættu- og tjónamat
+66.22	Starfsemi umboðsmanna og miðlara í vátryggingum
+66.22.0	Starfsemi umboðsmanna og miðlara í vátryggingum
+66.29	Önnur starfsemi tengd vátryggingum og lífeyrissjóðum
+66.29.0	Önnur starfsemi tengd vátryggingum og lífeyrissjóðum
+66.3	Stýring verðbréfasjóða
+66.30	Stýring verðbréfasjóða
+66.30.0	Stýring verðbréfasjóða
+68	Fasteignaviðskipti
+68.1	Kaup og sala á eigin fasteignum
+68.10	Kaup og sala á eigin fasteignum
+68.10.0	Kaup og sala á eigin fasteignum
+68.2	Fasteignaleiga
+68.20	Fasteignaleiga
+68.20.1	Leiga íbúðarhúsnæðis
+68.20.2	Leiga atvinnuhúsnæðis
+68.20.3	Leiga á landi og landréttindum
+68.3	Fasteignaviðskipti gegn þóknun eða samkvæmt samningi
+68.31	Fasteignamiðlun
+68.31.0	Fasteignamiðlun
+68.32	Fasteignarekstur gegn þóknun eða samkvæmt samningi
+68.32.0	Fasteignarekstur gegn þóknun eða samkvæmt samningi
+69	Lögfræðiþjónusta og reikningshald
+69.1	Lögfræðiþjónusta
+69.10	Lögfræðiþjónusta
+69.10.0	Lögfræðiþjónusta
+69.2	Reikningshald, bókhald og endurskoðun; skattaráðgjöf
+69.20	Reikningshald, bókhald og endurskoðun; skattaráðgjöf
+69.20.0	Reikningshald, bókhald og endurskoðun; skattaráðgjöf
+70	Starfsemi höfuðstöðva, starfsemi við rekstrarráðgjöf
+70.1	Starfsemi höfuðstöðva
+70.10	Starfsemi höfuðstöðva
+70.10.0	Starfsemi höfuðstöðva
+70.2	Rekstrarráðgjöf
+70.21	Almannatengsl
+70.21.0	Almannatengsl
+70.22	Viðskiptaráðgjöf og önnur rekstrarráðgjöf
+70.22.0	Viðskiptaráðgjöf og önnur rekstrarráðgjöf
+71	Starfsemi arkitekta og verkfræðinga; tæknilegar prófanir og greining
+71.1	Starfsemi arkitekta og verkfræðinga og skyld tæknileg ráðgjöf
+71.11	Starfsemi arkitekta og skyld tæknileg ráðgjöf
+71.11.0	Starfsemi arkitekta og skyld tæknileg ráðgjöf
+71.12	Verkfræðistarfsemi og skyld tæknileg ráðgjöf
+71.12.1	Starfsemi verkfræðinga og skyld tæknileg ráðgjöf
+71.12.2	Starfsemi á sviði landmælinga; jarðfræðilegar rannsóknir
+71.2	Tæknilegar prófanir og greining
+71.20	Tæknilegar prófanir og greining
+71.20.0	Tæknilegar prófanir og greining
+72	Vísindarannsóknir og þróunarstarf
+72.1	Rannsóknir og þróunarstarf í raunvísindum og verkfræði
+72.11	Rannsóknir og þróunarstarf í líftækni
+72.11.0	Rannsóknir og þróunarstarf í líftækni
+72.19	Aðrar rannsóknir og þróunarstarf í raunvísindum og verkfræði
+72.19.0	Aðrar rannsóknir og þróunarstarf í raunvísindum og verkfræði
+72.2	Rannsóknir og þróunarstarf í félags- og hugvísindum
+72.20	Rannsóknir og þróunarstarf í félags- og hugvísindum
+72.20.0	Rannsóknir og þróunarstarf í félags- og hugvísindum
+73	Auglýsingastarfsemi og markaðsrannsóknir
+73.1	Auglýsingastarfsemi
+73.11	Auglýsingastofur
+73.11.0	Auglýsingastofur
+73.12	Auglýsingamiðlun
+73.12.0	Auglýsingamiðlun
+73.2	Markaðsrannsóknir og skoðanakannanir
+73.20	Markaðsrannsóknir og skoðanakannanir
+73.20.0	Markaðsrannsóknir og skoðanakannanir
+74	Önnur sérfræðileg, vísindaleg og tæknileg starfsemi
+74.1	Sérhæfð hönnun
+74.10	Sérhæfð hönnun
+74.10.0	Sérhæfð hönnun
+74.2	Ljósmyndaþjónusta
+74.20	Ljósmyndaþjónusta
+74.20.0	Ljósmyndaþjónusta
+74.3	Þýðingar- og túlkunarþjónusta
+74.30	Þýðingar- og túlkunarþjónusta
+74.30.0	Þýðingar- og túlkunarþjónusta
+74.9	Önnur ótalin sérfræðileg, vísindaleg og tæknileg starfsemi
+74.90	Önnur ótalin sérfræðileg, vísindaleg og tæknileg starfsemi
+74.90.0	Önnur ótalin sérfræðileg, vísindaleg og tæknileg starfsemi
+75	Dýralækningar
+75.0	Dýralækningar
+75.00	Dýralækningar
+75.00.0	Dýralækningar
+77	Leigustarfsemi, þó ekki fasteignaleiga
+77.1	Leiga á vélknúnum ökutækjum
+77.11	Leiga á bifreiðum og léttum vélknúnum ökutækjum
+77.11.0	Leiga á bifreiðum og léttum vélknúnum ökutækjum
+77.12	Leiga á vörubifreiðum
+77.12.0	Leiga á vörubifreiðum
+77.2	Leiga á munum til einka- og heimilisnota
+77.21	Leiga á tómstunda- og íþróttavörum
+77.21.0	Leiga á tómstunda- og íþróttavörum
+77.22	Leiga á myndböndum og -diskum
+77.22.0	Leiga á myndböndum og -diskum
+77.29	Leiga á öðrum ótöldum munum til einka- og heimilisnota
+77.29.0	Leiga á öðrum ótöldum munum til einka- og heimilisnota
+77.3	Leiga á öðrum vélum og búnaði
+77.31	Leiga á landbúnaðarvélum og -tækjum
+77.31.0	Leiga á landbúnaðarvélum og -tækjum
+77.32	Leiga á vinnuvélum og tækjum til byggingaframkvæmda og mannvirkjagerðar
+77.32.0	Leiga á vinnuvélum og tækjum til byggingaframkvæmda og mannvirkjagerðar
+77.33	Leiga á tölvum, skrifstofuvélum og -búnaði
+77.33.0	Leiga á tölvum, skrifstofuvélum og -búnaði
+77.34	Leiga á búnaði til flutninga á sjó- og vatnaleiðum
+77.34.0	Leiga á búnaði til flutninga á sjó- og vatnaleiðum
+77.35	Leiga á loftförum
+77.35.0	Leiga á loftförum
+77.39	Leiga á öðrum ótöldum vélum og búnaði
+77.39.0	Leiga á öðrum ótöldum vélum og búnaði
+77.4	Leiga á hugverkum og skyldum eignum sem ekki njóta höfundarréttar
+77.40	Leiga á hugverkum og skyldum eignum sem ekki njóta höfundarréttar
+77.40.0	Leiga á hugverkum og skyldum eignum sem ekki njóta höfundarréttar
+78	Atvinnumiðlun
+78.1	Ráðningarstofur
+78.10	Ráðningarstofur
+78.10.0	Ráðningarstofur
+78.2	Starfsmannaleigur
+78.20	Starfsmannaleigur
+78.20.0	Starfsmannaleigur
+78.3	Önnur þjónusta tengd starfsmannahaldi
+78.30	Önnur þjónusta tengd starfsmannahaldi
+78.30.0	Önnur þjónusta tengd starfsmannahaldi
+79	Ferðaskrifstofur, ferðaskipuleggjendur og önnur bókunarþjónusta
+79.1	Starfsemi ferðaskrifstofa og ferðaskipuleggjenda
+79.11	Ferðaskrifstofur
+79.11.0	Ferðaskrifstofur
+79.12	Ferðaskipuleggjendur
+79.12.0	Ferðaskipuleggjendur
+79.9	Önnur bókunarþjónusta og tengd starfsemi
+79.90	Önnur bókunarþjónusta og tengd starfsemi
+79.90.0	Önnur bókunarþjónusta og tengd starfsemi
+80	Öryggis- og rannsóknarstarfsemi
+80.1	Einkarekin öryggisþjónusta
+80.10	Einkarekin öryggisþjónusta
+80.10.0	Einkarekin öryggisþjónusta
+80.2	Starfsemi við öryggiskerfaþjónustu
+80.20	Starfsemi við öryggiskerfaþjónustu
+80.20.0	Starfsemi við öryggiskerfaþjónustu
+80.3	Rannsóknarstarfsemi
+80.30	Rannsóknarstarfsemi
+80.30.0	Rannsóknarstarfsemi
+81	Fasteignarumsýsla, hreingerningarþjónusta og skrúðgarðyrkja
+81.1	Blönduð fasteignarumsýsla
+81.10	Blönduð fasteignarumsýsla
+81.10.0	Blönduð fasteignarumsýsla
+81.2	Hreingerningarþjónusta
+81.21	Almenn þrif bygginga
+81.21.0	Almenn þrif bygginga
+81.22	Önnur þrif á byggingum og í iðnaði
+81.22.0	Önnur þrif á byggingum og í iðnaði
+81.29	Önnur ótalin hreingerningarþjónusta
+81.29.0	Önnur ótalin hreingerningarþjónusta
+81.3	Skrúðgarðyrkja
+81.30	Skrúðgarðyrkja
+81.30.0	Skrúðgarðyrkja
+82	Skrifstofuþjónusta og önnur þjónusta við atvinnurekstur
+82.1	Skrifstofuþjónusta
+82.11	Blönduð skrifstofuþjónusta
+82.11.0	Blönduð skrifstofuþjónusta
+82.19	Ljósritun, meðferð skjala og önnur sérhæfð skrifstofuþjónusta
+82.19.0	Ljósritun, meðferð skjala og önnur sérhæfð skrifstofuþjónusta
+82.2	Símsvörun og úthringiþjónusta
+82.20	Símsvörun og úthringiþjónusta
+82.20.0	Símsvörun og úthringiþjónusta
+82.3	Skipulagning á ráðstefnum og vörusýningum
+82.30	Skipulagning á ráðstefnum og vörusýningum
+82.30.0	Skipulagning á ráðstefnum og vörusýningum
+82.9	Önnur þjónusta við atvinnurekstur
+82.91	Innheimtuþjónusta og upplýsingar um lánstraust
+82.91.0	Innheimtuþjónusta og upplýsingar um lánstraust
+82.92	Pökkunarstarfsemi
+82.92.0	Pökkunarstarfsemi
+82.99	Önnur ótalin þjónusta við atvinnurekstur
+82.99.0	Önnur ótalin þjónusta við atvinnurekstur
+84	Opinber stjórnsýsla, varnarmál og almannatryggingar
+84.1	Æðsta stjórnsýsla ríkis, löggjafarstörf og framkvæmd efnahags- og félagsmála
+84.11	Almenn stjórnsýsla og löggjöf
+84.11.0	Almenn stjórnsýsla og löggjöf
+84.12	Stjórnsýsla á sviði heilbrigðisþjónustu, mennta- og menning-
+84.12.0	Stjórnsýsla á sviði heilbrigðisþjónustu, mennta- og menning-
+84.13	Stjórnsýsla í þágu atvinnuveganna
+84.13.0	Stjórnsýsla í þágu atvinnuveganna
+84.2	Utanríkisþjónusta, dómstólar, löggæsla og björgunarstarfsemi
+84.21	Utanríkisþjónusta
+84.21.0	Utanríkisþjónusta
+84.22	Varnarmál
+84.22.0	Varnarmál
+84.23	Dómstólar og fangelsi
+84.23.0	Dómstólar og fangelsi
+84.24	Löggæsla og almannaöryggi
+84.24.0	Löggæsla og almannaöryggi
+84.25	Slökkviliðs- og björgunarstarfsemi
+84.25.0	Slökkviliðs- og björgunarstarfsemi
+84.3	Almannatryggingar
+84.30	Almannatryggingar
+84.30.0	Almannatryggingar
+85	Fræðslustarfsemi
+85.1	Fræðslustarfsemi á leikskólastigi
+85.10	Fræðslustarfsemi á leikskólastigi
+85.10.0	Fræðslustarfsemi á leikskólastigi
+85.2	Fræðslustarfsemi á grunnskólastigi
+85.20	Fræðslustarfsemi á grunnskólastigi
+85.20.0	Fræðslustarfsemi á grunnskólastigi
+85.3	Fræðslustarfsemi á framhaldsskólastigi
+85.31	Fræðslustarfsemi á framhaldsskólastigi - bóknám
+85.31.0	Fræðslustarfsemi á framhaldsskólastigi - bóknám
+85.32	Fræðslustarfsemi á framhaldsskólastigi – iðn- og verknám
+85.32.0	Fræðslustarfsemi á framhaldsskólastigi – iðn- og verknám
+85.4	Fræðslustarfsemi á æðra námsstigi
+85.41	Fræðslustarfsemi á á viðbótarstigi
+85.41.0	Fræðslustarfsemi á á viðbótarstigi
+85.42	Fræðslustarfsemi á háskólastigi
+85.42.0	Fræðslustarfsemi á háskólastigi
+85.5	Önnur fræðslustarfsemi
+85.51	Íþrótta- og tómstundakennsla
+85.51.0	Íþrótta- og tómstundakennsla
+85.52	Listnám
+85.52.0	Listnám
+85.53	Ökuskólar, flugskólar o.þ.h.
+85.53.0	Ökuskólar, flugskólar o.þ.h.
+85.59	Önnur ótalin fræðslustarfsemi
+85.59.0	Önnur ótalin fræðslustarfsemi
+85.6	Þjónusta við fræðslustarfsemi
+85.60	Þjónusta við fræðslustarfsemi
+85.60.0	Þjónusta við fræðslustarfsemi
+86	Heilbrigðisþjónusta
+86.1	Sjúkrahús
+86.10	Sjúkrahús
+86.10.0	Sjúkrahús
+86.2	Læknisþjónusta og tannlækningar
+86.21	Heilsugæsla og heimilislækningar
+86.21.0	Heilsugæsla og heimilislækningar
+86.22	Sérfræðilækningar
+86.22.0	Sérfræðilækningar
+86.23	Tannlækningar
+86.23.0	Tannlækningar
+86.9	Önnur heilbrigðisþjónusta
+86.90	Önnur heilbrigðisþjónusta
+86.90.1	Starfsemi sjúkraþjálfara
+86.90.2	Starfsemi sálfræðinga
+86.90.3	Rannsóknarstofur í læknisfræði
+86.90.9	Önnur ótalin heilbrigðisþjónusta
+87	Umönnun á dvalarheimilum
+87.1	Dvalarheimili með hjúkrun
+87.10	Dvalarheimili með hjúkrun
+87.10.0	Dvalarheimili með hjúkrun
+87.2	Dvalarheimili á sviði þroskahömlunar, geðheilbrigðis og vímuefnamisnotkunar
+87.20	Dvalarheimili á sviði þroskahömlunar, geðheilbrigðis og vímuefnamisnotkunar
+87.20.0	Dvalarheimili á sviði þroskahömlunar, geðheilbrigðis og vímuefnamisnotkunar
+87.3	Dvalarheimili fyrir aldraða og fatlaða
+87.30	Dvalarheimili fyrir aldraða og fatlaða
+87.30.1	Dvalarheimili fyrir aldraða
+87.30.2	Heimili fyrir fatlaða
+87.9	Önnur ótalin dvalarheimili
+87.90	Önnur ótalin dvalarheimili
+87.90.0	Önnur ótalin dvalarheimili
+88	Félagsþjónusta án dvalar á stofnun
+88.1	Félagsþjónusta án gistiaðstöðu fyrir aldraða og fatlaða
+88.10	Félagsþjónusta án gistiaðstöðu fyrir aldraða og fatlaða
+88.10.0	Félagsþjónusta án gistiaðstöðu fyrir aldraða og fatlaða
+88.9	Önnur félagsþjónusta án dvalar á stofnun
+88.91	Dagvistun barna
+88.91.1	Starfsemi dagmæðra og önnur dagvistun ungbarna
+88.91.2	Starfsemi skóladagheimila og frístundaheimila
+88.99	Önnur ótalin félagsþjónusta án dvalar á stofnun
+88.99.0	Önnur ótalin félagsþjónusta án dvalar á stofnun
+90	Skapandi listir og afþreying
+90.0	Skapandi listir og afþreying
+90.01	Sviðslistir
+90.01.0	Sviðslistir
+90.02	Þjónusta við sviðslistir
+90.02.0	Þjónusta við sviðslistir
+90.03	Listsköpun
+90.03.0	Listsköpun
+90.04	Rekstur húsnæðis og annarrar aðstöðu fyrir menningarstarfsemi
+90.04.0	Rekstur húsnæðis og annarrar aðstöðu fyrir menningarstarfsemi
+91	Starfsemi safna og önnur menningarstarfsemi
+91.0	Starfsemi safna og önnur menningarstarfsemi
+91.01	Starfsemi bóka- og skjalasafna
+91.01.0	Starfsemi bóka- og skjalasafna
+91.02	Starfsemi safna
+91.02.0	Starfsemi safna
+91.03	Rekstur sögulegra staða og bygginga og áþekkra ferðamannastaða
+91.03.0	Rekstur sögulegra staða og bygginga og áþekkra ferðamannastaða
+91.04	Starfsemi grasagarða, dýragarða og þjóðgarða
+91.04.0	Starfsemi grasagarða, dýragarða og þjóðgarða
+92	Fjárhættu- og veðmálastarfsemi
+92.0	Fjárhættu- og veðmálastarfsemi
+92.00	Fjárhættu- og veðmálastarfsemi
+92.00.0	Fjárhættu- og veðmálastarfsemi
+93	Íþrótta- og tómstundastarfsemi
+93.1	Íþróttastarfsemi
+93.11	Rekstur íþróttamannvirkja
+93.11.0	Rekstur íþróttamannvirkja
+93.12	Starfsemi íþróttafélaga
+93.12.0	Starfsemi íþróttafélaga
+93.13	Heilsu- og líkamsræktarstöðvar
+93.13.0	Heilsu- og líkamsræktarstöðvar
+93.19	Önnur íþróttastarfsemi
+93.19.0	Önnur íþróttastarfsemi
+93.2	Starfsemi tengd tómstundum og skemmtun
+93.21	Starfsemi skemmti- og þemagarða
+93.21.0	Starfsemi skemmti- og þemagarða
+93.29	Önnur ótalin skemmtun og tómstundastarf
+93.29.0	Önnur ótalin skemmtun og tómstundastarf
+94	Starfsemi félagasamtaka
+94.1	Starfsemi samtaka í atvinnulífinu og félaga atvinnurekenda
+94.11	Starfsemi samtaka í atvinnulífinu og félaga atvinnurekenda
+94.11.0	Starfsemi samtaka í atvinnulífinu og félaga atvinnurekenda
+94.12	Starfsemi fagfélaga
+94.12.0	Starfsemi fagfélaga
+94.2	Starfsemi stéttarfélaga
+94.20	Starfsemi stéttarfélaga
+94.20.0	Starfsemi stéttarfélaga
+94.9	Starfsemi annarra félagasamtaka
+94.91	Starfsemi trúfélaga
+94.91.0	Starfsemi trúfélaga
+94.92	Starfsemi stjórnmálasamtaka
+94.92.0	Starfsemi stjórnmálasamtaka
+94.99	Starfsemi ótalinna félagasamtaka
+94.99.1	Starfsemi húsfélaga íbúðareigenda
+94.99.9	Starfsemi annarra ótalinna félagasamtaka
+95	Viðgerðir á tölvum og hlutum til einka- og heimilisnota
+95.1	Viðgerðir á tölvum og fjarskiptabúnaði
+95.11	Viðgerðir á tölvum og jaðarbúnaði
+95.11.0	Viðgerðir á tölvum og jaðarbúnaði
+95.12	Viðgerðir á fjarskiptabúnaði
+95.12.0	Viðgerðir á fjarskiptabúnaði
+95.2	Viðgerðir á hlutum til einka- og heimilisnota
+95.21	Viðgerðir á sjónvarps-, útvarps- og hljómtækjum og skyldum búnaði
+95.21.0	Viðgerðir á sjónvarps-, útvarps- og hljómtækjum og skyldum búnaði
+95.22	Viðgerðir á heimilistækjum og heimilis- og garðyrkjuáhöldum
+95.22.0	Viðgerðir á heimilistækjum og heimilis- og garðyrkjuáhöldum
+95.23	Viðgerðir á skófatnaði og leðurvörum
+95.23.0	Viðgerðir á skófatnaði og leðurvörum
+95.24	Viðgerðir á húsgögnum og áklæðum
+95.24.0	Viðgerðir á húsgögnum og áklæðum
+95.25	Viðgerðir á úrum, klukkum og skartgripum
+95.25.0	Viðgerðir á úrum, klukkum og skartgripum
+95.29	Viðgerðir á öðrum hlutum til einka- og heimilisnota
+95.29.0	Viðgerðir á öðrum hlutum til einka- og heimilisnota
+96	Önnur þjónustustarfsemi
+96.0	Önnur þjónustustarfsemi
+96.01	Þvottahús og efnalaugar
+96.01.0	Þvottahús og efnalaugar
+96.02	Hárgreiðslu- og snyrtistofur
+96.02.1	Hársnyrtistofur
+96.02.2	Snyrtistofur
+96.03	Útfararþjónusta og tengd starfsemi
+96.03.0	Útfararþjónusta og tengd starfsemi
+96.04	Nuddstofur, sólbaðsstofur, gufuböð o.þ.h.
+96.04.0	Nuddstofur, sólbaðsstofur, gufuböð o.þ.h.
+96.09	Önnur ótalin þjónustustarfsemi
+96.09.0	Önnur ótalin þjónustustarfsemi
+97	Heimilishald með launuðu starfsfólki
+97.0	Heimilishald með launuðu starfsfólki
+97.00	Heimilishald með launuðu starfsfólki
+97.00.0	Heimilishald með launuðu starfsfólki
+98	Þjónustustarfsemi og framleiðsla á heimilum á ýmis konar vöru til eigin nota
+98.1	Framleiðsla á heimilum á ýmis konar vöru til eigin nota
+98.10	Framleiðsla á heimilum á ýmis konar vöru til eigin nota
+98.10.0	Framleiðsla á heimilum á ýmis konar vöru til eigin nota
+98.2	Ýmis konar þjónustustarfsemi á heimilum í eigin þágu
+98.20	Ýmis konar þjónustustarfsemi á heimilum í eigin þágu
+98.20.0	Ýmis konar þjónustustarfsemi á heimilum í eigin þágu
+99	Starfsemi alþjóðlegra stofnana og samtaka með úrlendisrétt
+99.0	Starfsemi alþjóðlegra stofnana og samtaka með úrlendisrétt
+99.00	Starfsemi alþjóðlegra stofnana og samtaka með úrlendisrétt
+99.00.0	Starfsemi alþjóðlegra stofnana og samtaka með úrlendisrétt
+99.99.9	Óþekkt starfsemi
+76	BÁLKUR A » Landbúnaður, skógrækt og fiskveiðar
+A	Landbúnaður, skógrækt og fiskveiðar
+B	Námugröftur og vinnsla hráefna úr jörðu
+C	Framleiðsla
+D	Rafmagns-, gas- og hitaveitur
+E	Vatnsveita, fráveita, meðhöndlun úrgangs og afmengun
+F	Byggingarstarfsemi og mannvirkjagerð
+G	Heild- og smásöluverslun, viðgerðir á vélknúnum ökutækjum
+H	Flutningur og geymsla
+I	Rekstur gististaða og veitingarekstur
+J	Upplýsingar og fjarskipti
+K	Fjármála- og vátryggingastarfsemi
+L	Fasteignaviðskipti
+M	Sérfræðileg, vísindaleg og tæknileg starfsemi
+N	Leigustarfsemi og ýmis sérhæfð þjónusta
+O	Opinber stjórnsýsla og varnarmál; almannatryggingar
+P	Fræðslustarfsemi
+Q	Heilbrigðis- og félagsþjónusta
+R	Menningar-, íþrótta- og tómstundastarfsemi
+S	Félagasamtök og önnur þjónustustarfsemi
+T	Atvinnurekstur innan heimilis, þjónustustarfsemi og vöruframleiðsla til eigin nota
+U	Starfsemi stofnana og samtaka með úrlendisrétt
