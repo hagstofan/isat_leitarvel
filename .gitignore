@@ -1,0 +1,15 @@
+.venv/
+.logs/
+__pycache__/
+*.db
+.env
+
+# Local only, never published: the page copies, their demos and the system diagrams (see local_pages.py).
+local_pages.py
+clone/
+tools/make_clone.py
+static/demo-fallback.html
+static/system.html
+/dist/
+/themes/*
+!/themes/README.md
