@@ -1,26 +1,26 @@
-name: Deploy static search
+name: Build and publish static search
 
 on:
   push:
     branches: [main]
+    tags: ["v*"]
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
   cancel-in-progress: false
 
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      contents: read
+      pages: read
+    outputs:
+      pages_enabled: ${{ steps.pages.outputs.enabled }}
 
     steps:
       - uses: actions/checkout@v7
@@ -35,12 +35,80 @@ jobs:
       - name: Build static website
         run: python -X utf8 tools/build_static.py
 
-      - uses: actions/configure-pages@v5
+      - name: Upload downloadable website
+        uses: actions/upload-artifact@v7
+        with:
+          name: static-search
+          path: dist
+          include-hidden-files: true
+          if-no-files-found: error
 
-      - uses: actions/upload-pages-artifact@v4
+      - name: Check Pages configuration
+        if: github.ref == 'refs/heads/main'
+        id: pages
+        uses: actions/github-script@v9
+        with:
+          script: |
+            let enabled = false;
+            try {
+              const { data } = await github.rest.repos.getPages(context.repo);
+              enabled = data.build_type === "workflow";
+            } catch (error) {
+              if (![403, 404].includes(error.status)) throw error;
+              core.notice(`Pages is unavailable (HTTP ${error.status}).`);
+            }
+            core.setOutput("enabled", String(enabled));
+            if (!enabled) core.notice("Skipping Pages deployment; the download is still available.");
+
+      - name: Upload Pages artifact
+        if: steps.pages.outputs.enabled == 'true'
+        uses: actions/upload-pages-artifact@v4
         with:
           path: dist
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main' && needs.build.outputs.pages_enabled == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - uses: actions/configure-pages@v5
 
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  release:
+    needs: build
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: static-search
+          path: dist
+
+      - name: Package website
+        run: |
+          cd dist
+          zip -qr ../static-search.zip .
+
+      - name: Publish release ZIP
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" > /dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" static-search.zip --repo "$GITHUB_REPOSITORY" --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" static-search.zip --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes --title "$GITHUB_REF_NAME"
+          fi
