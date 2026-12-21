@@ -1,4 +1,4 @@
-"""Pick an ÍSAT 2025 class with a decision model (Clef on Workers AI), the way ../kev_test/nace.py does with Kev.
+"""Pick an ÍSAT 2025 class with a decision model (Clef on Workers AI).
 
 It walks down the tree: section → division → group → class. At each level the model chooses among the
 children of the few branches still open (a small beam), all in one request. A last request compares
@@ -21,7 +21,6 @@ ENOUGH_Q = ("The person's business could belong to one of these activity classes
             "these classes applies, without asking the person anything more?")
 
 # Plain-language section descriptions: the official titles are too abstract for a decision model
-# (from ../kev_test/nace.py, where they lifted section accuracy from 3/7 to 10/10).
 SECTIONS = {
     "A": "farming, forestry, fishing, aquaculture",
     "B": "mining, quarrying, oil and gas extraction",
