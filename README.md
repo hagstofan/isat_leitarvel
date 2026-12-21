@@ -88,22 +88,12 @@ python -m http.server 8001 --bind 127.0.0.1 --directory dist
 Open:
 
 - [Default design](http://127.0.0.1:8001/)
-- [Hagstofa design](http://127.0.0.1:8001/hagstofa/)
-- [Skatturinn design](http://127.0.0.1:8001/skattur/)
 
 Stop the preview server with Ctrl+C. Serve the files through HTTP rather than opening `index.html` directly.
 
 Rebuild after changing the data or frontend. `dist/` is generated output and is excluded by `.gitignore`. GitHub Actions builds it automatically for deployment.
 
 ## Pages and API
-
-All three designs are available in both deployment modes:
-
-| Design | Python application | Static website |
-|---|---|---|
-| Default | `/` | `./` |
-| Hagstofa | `/hagstofa` | `hagstofa/` |
-| Skatturinn | `/skattur` | `skattur/` |
 
 Static paths are relative to the website's base URL, including the repository path when hosted as a GitHub Pages project site.
 
@@ -232,12 +222,6 @@ Dictionary mapping methods are `direct`, `default`, `reviewed` and `none`. The o
 
 ## Pages and API
 
-| Page | Appearance |
-|---|---|
-| `/` | Neutral design with Inter |
-| `/hagstofa` | Hagstofa colours with Source Sans 3 as the bundled fallback font |
-| `/skattur` | Skatturinn colours with Archivo and Roboto |
-
 The pages share `static/app.js` and `static/chat.css`. Clicking a result opens its hierarchy, English title, notes, links to referenced codes and copy/select control. Chat history stays in the page while the chat is closed and reopened, and is cleared on reload. It is sent to the server with each chat message; the server session tracks counters rather than storing the conversation history.
 
 | Method and path | Purpose |
@@ -306,7 +290,7 @@ Counters and sessions are in process memory: restarting clears them, and multipl
 | `TURNSTILE_SITE_KEY` | unset | Public widget key; paired with the secret key to enable verification |
 | `TURNSTILE_SECRET_KEY` | unset | Secret key for server-side Turnstile verification |
 
-Only use header-based IP modes behind the corresponding trusted proxy setup. `run.sh` defaults to `direct` without a tunnel and `cloudflare` with one, unless the environment already specifies a mode. `render.yaml` specifies `forwarded`.
+Only use header-based IP modes behind the corresponding trusted proxy setup.
 
 To enable captcha, configure a Turnstile widget for the application's hostname and set both keys before restarting. Test successful and rejected verification in the actual deployment. The code alone does not establish that captcha is enabled or tested on a live service.
 
@@ -314,7 +298,7 @@ To enable captcha, configure a Turnstile widget for the application's hostname a
 
 Both versions support iframe embedding, automatic height messages and code-selection messages. Use the appropriate page URL from the table above.
 
-For the Python application, `FRAME_ANCESTORS` controls which sites may embed the app; its default is `*`. Static hosting headers are controlled by the hosting service. `PORT` defaults to `8000` in `run.sh`; for direct Uvicorn startup, use `--port`.
+For the Python application, `FRAME_ANCESTORS` controls which sites may embed the app; its default is `*`. Static hosting headers are controlled by the hosting service.
 
 Chat is always disabled in the static website. The `ai=0` option below applies to the Python application; a URL parameter cannot enable chat in static mode.
 
@@ -355,14 +339,11 @@ The iframe posts `{type: "isat-search:height", height}` for resizing and, with `
 
 ## External services and logs
 
-## External services and logs
-
 - **Python keyword search:** queries are sent to the application server and evaluated there. This search path does not call an AI provider.
 - **Static keyword search:** the browser downloads the classification JSON and evaluates searches locally. Search and detail views make no API or AI requests.
 - **AI chat:** conversation text, its translation and candidate classification context are sent to Cloudflare Workers AI.
 - **AI debug output:** completed classifications print a terminal table containing all finalists, hierarchy scores, title-based scores, notes-based scores and final scores. Sufficiency, ranking overrides, the next action and clarification reasons are printed below it. The English translation is printed separately.
-- **Server logs:** limit messages include the IP used for counting. Additional HTTP/access logging depends on the server and hosting configuration. When started through `run.sh`, server output is redirected to `.logs/app.log`.
-- **Fonts:** application fonts are served from the website's own `static/fonts/` directory.
+- **Server logs:** limit messages include the IP used for counting. Additional HTTP/access logging depends on the server and hosting configuration.
 - **Python-only integrations:** enabling Turnstile loads its script from Cloudflare and performs external verification. The interactive `/api/docs` page uses the default Swagger UI CDN assets. Tunnel modes send application traffic through Cloudflare.
 - **Data imports:** the importer uses the included EU JSON caches. Missing caches or an explicit `--refresh` require downloading EU data.
 
