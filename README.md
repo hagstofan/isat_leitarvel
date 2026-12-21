@@ -181,6 +181,7 @@ The following are the defaults in `ai.py`; they can be overridden. Availability 
 | `TRANSLATE_MODEL` | `@cf/google/gemma-4-26b-a4b-it` | Translate the conversation into English |
 | `DECISION_MODEL` | `@cf/cloudflare/clef-omni` | Rank classification options and assess whether more information is needed |
 | `QUESTION_MODEL` | `@cf/deepseek-ai/deepseek-v4.1-flash-1017` | Write one follow-up question in Icelandic |
+| `CHAT_DEBUG` | unset (off) | Development only: `1` prints each translated conversation and its classification scores to the server log. |
 
 The code sends settings intended to reduce or disable reasoning for supported model families. The precise request options depend on the model name.
 
@@ -352,7 +353,7 @@ The iframe posts `{type: "isat-search:height", height}` for resizing and, with `
 - **Python keyword search:** queries are sent to the application server and evaluated there. This search path does not call an AI provider.
 - **Static keyword search:** the browser downloads the classification JSON and evaluates searches locally. Search and detail views make no API or AI requests.
 - **AI chat:** conversation text, its translation and candidate classification context are sent to Cloudflare Workers AI.
-- **AI debug output:** completed classifications print a terminal table containing all finalists, hierarchy scores, title-based scores, notes-based scores and final scores. Sufficiency, ranking overrides, the next action and clarification reasons are printed below it. The English translation is printed separately.
+- **AI debug output (off by default):** conversation text is not printed to the server log unless `CHAT_DEBUG=1` is set. Use for develeopmnt only, never on a public service. When it is on, completed classifications print a terminal table containing all finalists, hierarchy scores, title-based scores, notes-based scores and final scores. Sufficiency, ranking overrides, the next action and clarification reasons are printed below it. The English translation is printed separately.
 - **Server logs:** limit messages include the IP used for counting. Additional HTTP/access logging depends on the server and hosting configuration.
 - **Python-only integrations:** enabling Turnstile loads its script from Cloudflare and performs external verification. The interactive `/api/docs` page uses the default Swagger UI CDN assets.
 - **Data imports:** the importer uses the included EU JSON caches. Missing caches or an explicit `--refresh` require downloading EU data.

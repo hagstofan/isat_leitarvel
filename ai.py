@@ -12,10 +12,12 @@ After MAX_QUESTIONS follow-ups in a row the chat stops asking and shows its best
 over after codes are shown, so the user can say they don't fit and the chat asks again.
 
 Settings come from the environment or .env:
-    CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_API_TOKEN   required; without them the chat is off
+    CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_API_TOKEN    required; without them the chat is off
     DECISION_MODEL                                 default @cf/cloudflare/clef-omni
     QUESTION_MODEL                                 default @cf/deepseek-ai/deepseek-v4.1-flash-1017
     TRANSLATE_MODEL                                default @cf/google/gemma-4-26b-a4b-it
+    CHAT_DEBUG=1                                   development only, print each translated conversation 
+                                                   and the scores behind the answer. Off by default.
 """
 
 import json
@@ -51,6 +53,8 @@ QUESTION_MODEL = os.environ.get("QUESTION_MODEL", "@cf/deepseek-ai/deepseek-v4.1
 TRANSLATE_MODEL = os.environ.get("TRANSLATE_MODEL", "@cf/google/gemma-4-26b-a4b-it")
 TRANSLATE_TIMEOUT = 12  # seconds; Workers AI is sometimes very slow, and the chat can do without it
 ENABLED = bool(ACCOUNT and TOKEN)
+# Prints what users write, so it must stay off in production.
+DEBUG = os.environ.get("CHAT_DEBUG", "").strip().lower() in ("1", "true", "yes", "on")
 
 MAX_QUESTIONS = 3  # follow-up questions before the chat just shows its best guesses
 SHOW_MIN_PROB = 0.02  # classes shown as suggestions besides the top one (up to 3 in all)
@@ -295,17 +299,19 @@ def answer(history, tree, questions_asked=0):
     """One chat turn. questions_asked: follow-up questions in a row so far (since codes were last shown).
     Returns (reply, codes, debug info); no codes means the reply is a question."""
     english = translate(history)
-    print(
-        f"\nEnglish translation: {english or '[unavailable; using Icelandic only]'}",
-        flush=True,
-    )
+    if DEBUG:
+        print(
+            f"\nEnglish translation: {english or '[unavailable; using Icelandic only]'}",
+            flush=True,
+        )
     decision = classify.decide(
         decision_ask,
         tree,
         decision_state(history, english),
     )
 
-    print_decision_table(decision, tree, questions_asked)
+    if DEBUG:
+        print_decision_table(decision, tree, questions_asked)
 
     info = {
         "ranked": [
