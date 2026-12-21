@@ -269,6 +269,16 @@ Dictionary mapping methods are `direct`, `default`, `reviewed` and `none`. The o
 
 `tools/extract_isat2008.py` can regenerate the old titles and index from an ÍSAT 2008 PDF. The PDF is not included and is not needed for a normal build from the supplied files.
 
+
+## Data status and licence
+
+**The ÍSAT 2025 data in this repository is a draft.** Titles, notes and codes may change, and it should not be treated as the official published classification.
+
+The MIT licence in [LICENSE](LICENSE) covers the code, not the ÍSAT data. For the licence that applies to the ÍSAT data, see [hagstofa.is](https://hagstofa.is) or contact Hagstofa Íslands (Statistics Iceland). This also applies to the ÍSAT data included in the built website and the release ZIP.
+
+See [data/README.md](data/README.md) for the source of each file.
+
+
 ## Limits and captcha
 
 Limits apply to both AI chat and its keyword fallback. They count session starts and accepted message requests, rather than model tokens or spending.
