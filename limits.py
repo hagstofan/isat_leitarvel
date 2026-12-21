@@ -67,8 +67,8 @@ def client_ip(request):
 
     A header is only safe to read when a proxy we know of sets it, since a visitor can send any header:
         direct (default)  the address of the connection itself; right when nothing stands in between
-        cloudflare        CF-Connecting-IP; only behind the Cloudflare tunnel (run.sh sets this), which replaces it
-        forwarded         X-Forwarded-For, the entry added by the proxy in front (Render). Proxies append to
+        cloudflare        CF-Connecting-IP; only behind the Cloudflare tunnel, which replaces it
+        forwarded         X-Forwarded-For, the entry added by the proxy in front. Proxies append to
                           the list, so the visitor controls the start of it but not the end. With
                           TRUSTED_PROXIES=2 or more, entries added by more proxies in a row are skipped.
     """

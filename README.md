@@ -43,13 +43,9 @@ python tools/import_nace.py
 python -m uvicorn app:app --host 127.0.0.1 --port 8000
 ```
 
-
 Open [http://127.0.0.1:8000](http://127.0.0.1:8000). API documentation is at [http://127.0.0.1:8000/api/docs](http://127.0.0.1:8000/api/docs). Stop the server with Ctrl+C.
 
 The importer uses the included JSON caches unless they are missing or `--refresh` is supplied. Rebuilding from the supplied files does not need an EU data download. Package installation and AI chat require their respective external services.
-
-
-## Pages and API
 
 ## Build the static website
 
@@ -64,18 +60,18 @@ The builder:
 
 1. Rebuilds `data/isat.db` using the existing importer.
 2. Exports the prepared search index and classification details to JSON.
-3. Copies the frontend, styles and fonts.
-4. Generates the three page designs in `dist/`.
+3. Copies the frontend and styles.
+4. Generates the default page, and one page for each custom theme, in `dist/`.
 
 The build uses Python and the existing application modules. No Cloudflare credentials are needed. The generated website runs entirely through static files.
 
 | Generated path | Purpose |
 |---|---|
-| `dist/index.html` | Default design |
-| `dist/hagstofa/index.html` | Hagstofa design |
-| `dist/skattur/index.html` | Skatturinn design |
+| `dist/index.html` | Default page |
+| `dist/<name>/index.html` | Page for a custom theme, if any |
+| `dist/themes/<name>/` | Files of a custom theme, if any |
 | `dist/static/search-data.json` | Search index and details for every classification level |
-| `dist/static/` | JavaScript, styles and fonts |
+| `dist/static/` | JavaScript, styles and the code licence |
 
 The first search downloads the JSON. Subsequent searches and detail views reuse it in memory. Search follows the same matching and scoring rules as the Python implementation. Chat is disabled, including chat-status and captcha requests.
 
@@ -85,9 +81,7 @@ Preview the generated website through a local HTTP server:
 python -m http.server 8001 --bind 127.0.0.1 --directory dist
 ```
 
-Open:
-
-- [Default design](http://127.0.0.1:8001/)
+Open [http://127.0.0.1:8001/](http://127.0.0.1:8001/). A custom theme is at `/<name>/`.
 
 Stop the preview server with Ctrl+C. Serve the files through HTTP rather than opening `index.html` directly.
 
@@ -95,18 +89,73 @@ Rebuild after changing the data or frontend. `dist/` is generated output and is 
 
 ## Pages and API
 
+| Page | Python application | Static website |
+|---|---|---|
+| Default | `/` | `./` |
+| Custom theme, if added | `/<name>/` | `<name>/` |
+
 Static paths are relative to the website's base URL, including the repository path when hosted as a GitHub Pages project site.
 
 The pages share `static/app.js` and accept the embedding options below. Adding `?q=hótel` opens a page with that search filled in. Clicking a result opens its hierarchy, English title, notes, code references and copy/select control.
 
 In static mode, `static/static-search.js` supplies search results and details from the exported JSON. In Python mode, the frontend calls the API.
 
+### Custom themes
+
+The repository ships only the default design, which uses system fonts. To add another, create `themes/<name>/style.css`. It loads after the shared stylesheets and can override their CSS variables and selectors. A theme folder can also hold its own fonts and images, and an optional `index.html` that replaces the page template.
+
+The Python application discovers theme folders automatically; the static website must be rebuilt. `.gitignore` excludes theme folders, so a theme is only included in the GitHub Actions build if you commit it with `git add -f themes/<name>` or change that rule. Everything in a theme folder is published. See [themes/README.md](themes/README.md) for naming rules and responsibility for fonts and images.
+
 ### API (Python application only)
 
 The following endpoints are provided by FastAPI. They are not part of the static website.
 
+| Method and path | Purpose |
+|---|---|
+| `GET /api/search?q=hotel&limit=20` | Return `{query, total, results}`; query length ≤200, limit 1–100 |
+| `GET /api/class/55.10.0` | Detail for an entry at any level, including `level`, `path`, `description`, `includes`, `excludes`, `notes_lang`, `rules` and `nace2`; unknown codes return 404 |
+| `GET /api/chat/status` | Return `{available, captcha_site_key}` |
+| `POST /api/chat/start` | Check captcha and startup limits; return `{session}` |
+| `POST /api/chat` | Process one message with its submitted history; return `{reply, suggestions, last}` |
+| `GET /api/health` | Return `{ok: true}` |
+| `GET /api/docs` | Interactive OpenAPI documentation |
+
 Chat history stays in the page while the chat is closed and reopened, and is cleared on reload. Each chat message sends the conversation history to the server; the server session tracks counters rather than storing the conversation history.
 
+### Chat request sequence
+
+Start a session by posting JSON to `/api/chat/start`:
+
+```json
+{"captcha": ""}
+```
+
+Use an empty captcha value when Turnstile is disabled; otherwise supply a valid widget token. A successful response contains a session ID:
+
+```json
+{"session": "SESSION_ID"}
+```
+
+Then post to `/api/chat`, including the session ID on every request:
+
+```json
+{
+  "session": "SESSION_ID",
+  "messages": [
+    {"role": "user", "content": "Ég rek hárgreiðslustofu."}
+  ]
+}
+```
+
+For subsequent turns, include previous user messages and assistant replies in `messages`, followed by the new user message. The API allows 1–40 history entries, each containing a `user` or `assistant` role and content of up to 2,000 characters.
+
+Suggestions contain `{code, title, section, section_title}`. `last: true` means the session's message allowance is exhausted.
+
+| Status | Meaning |
+|---|---|
+| `401` with `{"error":"session"}` | Session not found, for example after a restart; start a new session |
+| `429` with `{"error":"limit"}` | Chat/message limit reached, or captcha verification failed; details are logged |
+| `422` | Request validation failed, including a missing session field or oversized history |
 
 ## Using the search
 
@@ -114,7 +163,7 @@ Chat history stays in the page while the chat is closed and reopened, and is cle
 - **Results** show the code, the Icelandic title and the section. When the match isn't in the title, a light line under it shows what matched (an Icelandic search word or note, or an English one marked `EN`), e.g. "↳ **vef**síðugerð" under 62.10.
 - **Clicking a result** opens it with a short animation: where it sits in the tree, its English title, the matching NACE 2 code, what it includes and excludes (click a code to jump to it) and a button that copies or picks the code ("Afrita" / "Velja"; no button with `copy=0` and without `select=1`). Clicking outside it, or Escape, closes it.
 - **Ask AI.** Under the results is a box: "Fannstu ekki rétta númerið? Lýstu starfseminni og fáðu aðstoð gervigreindar." Its "Spyrja gervigreind" button opens a chat over the page (on a white background), where the user describes the business. The chat either asks a follow-up question or suggests codes; clicking a code closes the chat and opens that code in the results. The conversation is kept when the chat is closed and opened again, until the page is reloaded. Replies come from `POST /api/chat`.
-- **Chat size when embedded:** an iframe no taller than the screen is filled top to bottom. After a long search the iframe can be much taller than the window; then the chat is placed in the part of the iframe that is visible in the host page (measured with `IntersectionObserver`, which works across domains), at most about one screen high. A page in an iframe on another domain can't read the host window's height, so the screen's available height minus 160px stands in for it. Chat styles are in `static/chat.css`, shared by all looks; each look sets `--accent`.
+- **Chat size when embedded:** an iframe no taller than the screen is filled top to bottom. After a long search the iframe can be much taller than the window; then the chat is placed in the part of the iframe that is visible in the host page (measured with `IntersectionObserver`, which works across domains), at most about one screen high. A page in an iframe on another domain can't read the host window's height, so the screen's available height minus 160px stands in for it. Chat styles are in `static/chat.css`, shared by all pages; a custom theme can set `--accent`.
 
 ## Configure AI chat
 
@@ -220,55 +269,6 @@ Dictionary mapping methods are `direct`, `default`, `reviewed` and `none`. The o
 
 `tools/extract_isat2008.py` can regenerate the old titles and index from an ÍSAT 2008 PDF. The PDF is not included and is not needed for a normal build from the supplied files.
 
-## Pages and API
-
-The pages share `static/app.js` and `static/chat.css`. Clicking a result opens its hierarchy, English title, notes, links to referenced codes and copy/select control. Chat history stays in the page while the chat is closed and reopened, and is cleared on reload. It is sent to the server with each chat message; the server session tracks counters rather than storing the conversation history.
-
-| Method and path | Purpose |
-|---|---|
-| `GET /api/search?q=hotel&limit=20` | Return `{query, total, results}`; query length ≤200, limit 1–100 |
-| `GET /api/class/55.10.0` | Detail for an entry at any level, including `level`, `path`, `description`, `includes`, `excludes`, `notes_lang`, `rules` and `nace2`; unknown codes return 404 |
-| `GET /api/chat/status` | Return `{available, captcha_site_key}` |
-| `POST /api/chat/start` | Check captcha and startup limits; return `{session}` |
-| `POST /api/chat` | Process one message with its submitted history; return `{reply, suggestions, last}` |
-| `GET /api/health` | Return `{ok: true}` |
-| `GET /api/docs` | Interactive OpenAPI documentation |
-
-### Chat request sequence
-
-Start a session by posting JSON to `/api/chat/start`:
-
-```json
-{"captcha": ""}
-```
-
-Use an empty captcha value when Turnstile is disabled; otherwise supply a valid widget token. A successful response contains a session ID:
-
-```json
-{"session": "SESSION_ID"}
-```
-
-Then post to `/api/chat`, including the session ID on every request:
-
-```json
-{
-  "session": "SESSION_ID",
-  "messages": [
-    {"role": "user", "content": "Ég rek hárgreiðslustofu."}
-  ]
-}
-```
-
-For subsequent turns, include previous user messages and assistant replies in `messages`, followed by the new user message. The API allows 1–40 history entries, each containing a `user` or `assistant` role and content of up to 2,000 characters.
-
-Suggestions contain `{code, title, section, section_title}`. `last: true` means the session's message allowance is exhausted.
-
-| Status | Meaning |
-|---|---|
-| `401` with `{"error":"session"}` | Session not found, for example after a restart; start a new session |
-| `429` with `{"error":"limit"}` | Chat/message limit reached, or captcha verification failed; details are logged |
-| `422` | Request validation failed, including a missing session field or oversized history |
-
 ## Limits and captcha
 
 Limits apply to both AI chat and its keyword fallback. They count session starts and accepted message requests, rather than model tokens or spending.
@@ -296,13 +296,13 @@ To enable captcha, configure a Turnstile widget for the application's hostname a
 
 ## Embedding
 
-Both versions support iframe embedding, automatic height messages and code-selection messages. Use the appropriate page URL from the table above.
+Both versions support iframe embedding, automatic height messages and code-selection messages. Use the appropriate page URL from [Pages and API](#pages-and-api).
 
 For the Python application, `FRAME_ANCESTORS` controls which sites may embed the app; its default is `*`. Static hosting headers are controlled by the hosting service.
 
 Chat is always disabled in the static website. The `ai=0` option below applies to the Python application; a URL parameter cannot enable chat in static mode.
 
-All three search pages support these query parameters:
+The default page and themed pages support these query parameters:
 
 | Parameter | Default | Effect |
 |---|---|---|
@@ -344,22 +344,23 @@ The iframe posts `{type: "isat-search:height", height}` for resizing and, with `
 - **AI chat:** conversation text, its translation and candidate classification context are sent to Cloudflare Workers AI.
 - **AI debug output:** completed classifications print a terminal table containing all finalists, hierarchy scores, title-based scores, notes-based scores and final scores. Sufficiency, ranking overrides, the next action and clarification reasons are printed below it. The English translation is printed separately.
 - **Server logs:** limit messages include the IP used for counting. Additional HTTP/access logging depends on the server and hosting configuration.
-- **Python-only integrations:** enabling Turnstile loads its script from Cloudflare and performs external verification. The interactive `/api/docs` page uses the default Swagger UI CDN assets. Tunnel modes send application traffic through Cloudflare.
+- **Python-only integrations:** enabling Turnstile loads its script from Cloudflare and performs external verification. The interactive `/api/docs` page uses the default Swagger UI CDN assets.
 - **Data imports:** the importer uses the included EU JSON caches. Missing caches or an explicit `--refresh` require downloading EU data.
 
 ## Deployment
 
 ### Static website: GitHub Pages
 
-The workflow in `.github/workflows/pages.yml` builds and publishes the static website:
+The workflow in `.github/workflows/pages.yml` ("Build and publish static search") builds and publishes the static website:
 
 1. Check out the repository and configure Python 3.12.
 2. Install `requirements.txt`.
 3. Run `python -X utf8 tools/build_static.py`.
-4. Upload `dist/` as the Pages artifact.
-5. Deploy the artifact to GitHub Pages.
+4. Upload `dist/` as a downloadable workflow artifact named `static-search`.
+5. On `main`, deploy the website to GitHub Pages, if Pages is enabled with GitHub Actions as its source. Otherwise this step is skipped.
+6. On a `v*` tag, publish the website as a ZIP file in a GitHub release (see below).
 
-The workflow runs on pushes to `main` and can also be started manually.
+The workflow runs on pushes to `main` and on `v*` tags, and can also be started manually.
 
 One-time repository setup:
 
@@ -368,11 +369,22 @@ One-time repository setup:
 
 Commit the application source, frontend, workflow, requirements and required files in `data/`. The build generates the database and static output. Keep `dist/` out of Git.
 
-After pushing to `main`, open **Actions → Deploy static search** to follow the build and deployment. A successful run provides the deployed website URL. The themed versions are available at `hagstofa/` and `skattur/` beneath that URL.
+After pushing to `main`, open **Actions → Build and publish static search** to follow the build and deployment. When Pages is enabled, a successful run provides the deployed website URL.
 
-To redeploy, push another change to `main`, or use **Actions → Deploy static search → Run workflow**. No Cloudflare credentials are required for the static build.
+To redeploy, push another change to `main`, or use **Actions → Build and publish static search → Run workflow**. No Cloudflare credentials are required for the static build.
 
 See the [GitHub Pages workflow documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
+
+### Static website: release ZIP
+
+Push a version tag to publish the built website as `static-search.zip` in a GitHub release:
+
+```bash
+git tag v0.2.0
+git push origin v0.2.0
+```
+
+If the release already exists, its ZIP file is replaced. The contents of the ZIP file can be uploaded to any static host.
 
 ### Static website: other hosts
 
@@ -414,7 +426,7 @@ After changing data or search behaviour:
 - Rebuild the database and static website.
 - Compare result ordering, totals and match explanations between the Python and static versions.
 - Try Icelandic and English terms, accented and unaccented text, multiword queries and numeric code prefixes.
-- Check all three designs, expanded details, code-reference links, copying and iframe selection.
+- Check the default page and any custom themes, expanded details, code-reference links, copying and iframe selection.
 - Check static hosting both at a domain root and beneath a URL subpath.
 - Confirm that static mode makes no API or AI requests.
 
